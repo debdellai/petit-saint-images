@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Génère les 4 slides du carrousel "saint du jour" (charte bleu nuit et or).
+"""Génère les 5 slides du carrousel "saint du jour" (charte bleu nuit et or).
 Usage : python3 generer_carrousel.py jour.json dossier_sortie
 Nécessite google-chrome (headless). Voir FICHE-STYLE.md pour le format du JSON.
 """
@@ -27,6 +27,10 @@ html,body{margin:0;width:1080px;height:1080px}
 .x{position:absolute;bottom:84px;left:0;right:0;font:500 26px Inter,sans-serif;color:#e8c46e}
 .pg{position:absolute;top:84px;right:96px;font:500 24px Inter,sans-serif;color:#e8c46e;opacity:.8}
 .ico{font-size:150px;line-height:1;margin-bottom:10px}
+.tr{display:flex;flex-direction:column;gap:26px;margin:20px 0 6px;width:100%}
+.tr div{font:400 32px/1.35 Inter,sans-serif}
+.tr div b{color:#e8c46e;font-weight:600}
+.tr .k{display:block;font:600 52px/1.1 "Cormorant Garamond",serif;color:#e8c46e;margin-bottom:4px}
 </style></head><body><div class="p"><div class="halo"></div><div class="frame"></div>'''
 
 def b(s):  # **mot** -> or, __mot__ -> italique
@@ -51,13 +55,14 @@ def main(src, outdir):
       f'<div class="in"><div class="d">{e(date)}</div><div class="n" style="font-size:{size}px">{e(n)}</div><div class="t">Bonne fête à tous les<br><b>{e(", ".join(prenoms[:4]))}{"…" if len(prenoms)>4 else ""}</b></div></div><div class="x">Glissez pour découvrir son histoire ➜</div>',
       f'<div class="in"><div class="d">{e(j.get("qui","Qui était-il ?"))}</div><div class="h">{e(j["titre_histoire"])}</div><div class="t">{b(j["histoire"])}</div><div class="sep"></div><div class="t" style="font-style:italic">{e(j["pensee"])}</div></div>',
       f'<div class="in">{ico}<div class="d">Le saviez-vous ?</div><div class="h" style="font-size:78px">{e(j["anecdote_titre"])}</div><div class="t">{b(j["anecdote"])}</div></div>',
-      f'<div class="in"><div class="d">Prénoms fêtés aujourd\'hui</div><div class="pr">{lp}</div><div class="m">{b(j["signification"])}</div><div class="sep"></div><div class="t">Taguez votre <b>{e(j["prenom_principal"])}</b> {e(j.get("accord","préféré"))}<br>et souhaitez-lui une belle fête !</div></div><div class="x">✦ Bonne fête à {e(j["bonne_fete_a"])} ✦</div>',
+      f'<div class="in"><div class="d">Prénoms fêtés aujourd\'hui</div><div class="pr">{lp}</div><div class="sep"></div><div class="d" style="font-size:40px;margin-bottom:12px">Ce que ça veut dire</div><div class="t">{b(j["signification"])}</div></div>',
+      f'<div class="in"><div class="d">{e(j["caractere_titre"])}</div><div class="tr">' + ''.join(f'<div><span class="k">{e(t)}</span>{b(d)}</div>' for t, d in j["traits"]) + f'</div><div class="sep" style="margin:30px auto"></div><div class="t">Taguez votre <b>{e(j["prenom_principal"])}</b> {e(j.get("accord","préféré"))} 👇</div></div><div class="x">✦ Bonne fête à {e(j["bonne_fete_a"])} ✦</div>',
     ]
     os.makedirs(outdir, exist_ok=True)
     tmp = tempfile.mkdtemp()
     for i, s in enumerate(S, 1):
         f = os.path.join(tmp, f's{i}.html')
-        open(f, 'w', encoding='utf-8').write(HEAD + s + f'<div class="pg">{i}/4</div></div></body></html>')
+        open(f, 'w', encoding='utf-8').write(HEAD + s + f'<div class="pg">{i}/{len(S)}</div></div></body></html>')
         out = os.path.join(outdir, f'slide-{i}.png')
         subprocess.run(['timeout', '60', 'google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu',
                         '--hide-scrollbars', '--window-size=1080,1080', '--virtual-time-budget=8000',

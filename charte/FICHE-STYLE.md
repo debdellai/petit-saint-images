@@ -7,13 +7,13 @@ Cette fiche suffit à elle seule pour produire chaque jour le post Facebook et I
 - **Quoi** : une publication par jour qui présente le saint ou la fête du jour (calendrier français des fêtes) et les prénoms fêtés avec leur signification.
 - **Où** : Facebook et Instagram, même contenu, hashtags adaptés.
 - **Ton** : un peu spirituel et fun. Chaleureux, bienveillant, jamais moralisateur ni bigot. Une pensée douce, un sourire, une anecdote qui surprend.
-- **Format** : carrousel de 4 slides carrées 1080 × 1080 + une légende.
+- **Format** : carrousel de 5 slides carrées 1080 × 1080 + une légende.
 
 ## 2. Méthode chaque jour
 
 1. **Trouver la fête du lendemain** (le post est préparé la veille) dans le calendrier français des fêtes : sources fiables comme nominis.cef.fr, ou le calendrier des postes. Vérifier deux sources en cas de doute.
 2. **Lister les prénoms fêtés** : le prénom principal, ses formes féminines et ses variantes courantes (4 à 7 prénoms, pas plus).
-3. **Trouver l'étymologie** du prénom principal (langue d'origine + sens en un ou deux mots).
+3. **Trouver l'étymologie** du prénom principal (langue d'origine + sens en un ou deux mots) et **le caractère** traditionnellement associé au prénom : 3 traits positifs, tirés des livres et sites de prénoms (onomastique populaire). C'est présenté avec légèreté (« on dit des André qu'ils sont… »), jamais comme une vérité scientifique, et toujours bienveillant.
 4. **Choisir l'anecdote fun** : un fait vrai, vérifiable et surprenant (patronage insolite, symbole connu, tradition, dicton, lien avec un objet du quotidien). Jamais d'invention.
 5. **Écrire la pensée spirituelle** : une question ou une phrase courte et ouverte, inspirée de la vie du saint, qui parle à tout le monde (croyant ou non).
 6. **Remplir le fichier JSON** du jour (voir section 5) et **générer les slides** avec `generer_carrousel.py`.
@@ -36,6 +36,8 @@ Si le jour n'est pas un saint mais une fête (Noël, Toussaint, Pâques…), gar
 
 💡 Signification : du [langue] [mot d'origine], « [sens] ». [Petite chute légère, avec un emoji.]
 
+🌟 Caractère : on dit des [Prénom] qu'ils/elles sont [trait 1], [trait 2] et [trait 3]. [Petite touche complice, avec un emoji.]
+
 👉 Glissez pour découvrir son histoire !
 
 💬 Vous connaissez un(e) [Prénom] ? Taguez-les en commentaire pour leur souhaiter une belle fête 🎉
@@ -53,7 +55,7 @@ Si le jour n'est pas un saint mais une fête (Noël, Toussaint, Pâques…), gar
 
 ## 4. Le visuel (charte fixe)
 
-- **4 slides carrées 1080 × 1080**, numérotées 1/4 à 4/4 en haut à droite.
+- **5 slides carrées 1080 × 1080**, numérotées 1/5 à 5/5 en haut à droite.
 - **Fond** : dégradé radial bleu nuit (#2c4a8c au centre vers #14234a), halo or doux en haut, cadre fin doré arrondi à 44 px du bord.
 - **Couleurs** : bleu nuit #14234a, or #e8c46e (petits titres, mots mis en valeur), ivoire #f6efe0 (texte).
 - **Polices** : Cormorant Garamond (date, titres, nom du saint), Inter (textes et prénoms).
@@ -61,8 +63,9 @@ Si le jour n'est pas un saint mais une fête (Noël, Toussaint, Pâques…), gar
   1. **Couverture** : date en italique doré, nom du saint en très grand, « Bonne fête à tous les [4 premiers prénoms]… », en bas « Glissez pour découvrir son histoire ➜ ».
   2. **Qui était-il / elle ?** : un titre court et accrocheur (un surnom, une qualité), 1 ou 2 phrases d'histoire (max 160 caractères), un trait doré, la pensée spirituelle en italique.
   3. **Le saviez-vous ?** : l'anecdote en titre exclamatif (max 50 caractères), puis 1 ou 2 phrases d'explication (max 140 caractères), mots clés en or.
-  4. **Prénoms fêtés aujourd'hui** : la liste sur deux lignes, la signification, un trait doré, « Taguez votre [Prénom] préféré(e) et souhaitez-lui une belle fête ! », en bas « ✦ Bonne fête à tous les … ✦ ».
-- Sur Facebook, publier les 4 images en album (ou la slide 1 seule si besoin).
+  4. **Prénoms fêtés aujourd'hui** : la liste sur deux lignes, un trait doré, « Ce que ça veut dire » et la signification (1 ou 2 phrases, max 120 caractères).
+  5. **Le caractère des [Prénom]** : 3 traits, chacun avec un mot en grand (doré) et une phrase courte (max 55 caractères), puis « Taguez votre [Prénom] préféré(e) 👇 », en bas « ✦ Bonne fête à tous les … ✦ ».
+- Sur Facebook, publier les 5 images en album (ou la slide 1 seule si besoin).
 
 ## 5. Générer les slides
 
@@ -72,7 +75,7 @@ Fichiers dans ce dossier : `generer_carrousel.py` (le gabarit) et `exemple-2026-
 python3 generer_carrousel.py jour.json dossier_de_sortie
 ```
 
-Il faut google-chrome installé (rendu headless). Le script produit `slide-1.png` à `slide-4.png`.
+Il faut google-chrome installé (rendu headless). Le script produit `slide-1.png` à `slide-5.png`.
 
 Champs du JSON :
 
@@ -90,7 +93,9 @@ Champs du JSON :
 | pensee | Et si on osait, nous aussi, … ? | une phrase |
 | anecdote_titre | La croix du drapeau écossais, c'est la sienne ! | |
 | anecdote | … patron de l'**Écosse**… | `**mot**` = en or |
-| signification | du grec __andreios__ : « courageux » | `__mot__` = italique |
+| signification | Du grec __andreios__, « courageux, viril ». Un prénom porté… | `__mot__` = italique |
+| caractere_titre | Le caractère des André | « Le caractère des Catherine » |
+| traits | [["Courageux", "Fidèle à son prénom, il fonce quand il le faut."], …] | exactement 3 paires [mot, phrase] |
 | picto (facultatif) | ⚓ | un emoji au-dessus de l'anecdote |
 
 ## 6. Exemple de référence complet (30 novembre 2026)
@@ -109,6 +114,8 @@ André, Andrée, Andréa, Andy, Andrew, Andreas
 
 💡 Signification : du grec andreios, « courageux, vaillant ». Un prénom qui a du cran 💪
 
+🌟 Caractère : on dit des André qu'ils sont courageux, loyaux et généreux. Le genre d'ami qu'on garde toute sa vie 🤝
+
 👉 Glissez pour découvrir son histoire !
 
 💬 Vous connaissez un André ou une Andréa ? Taguez-les en commentaire pour leur souhaiter une belle fête 🎉
@@ -116,4 +123,4 @@ André, Andrée, Andréa, Andy, Andrew, Andreas
 #saintdujour #bonnefete #saintandre #andre #prenom #signification #ephemeride #spiritualite
 ```
 
-Slides de référence : `../styles/carrousel-2026-11-30-1.png` à `-4.png`.
+Slides de référence : générées à partir de `exemple-2026-11-30.json`.

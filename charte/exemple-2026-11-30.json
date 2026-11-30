@@ -5,11 +5,33 @@
   "accord": "préféré",
   "bonne_fete_a": "tous les André(e)s",
   "qui": "Qui était-il ?",
-  "prenoms": ["André", "Andrée", "Andréa", "Andy", "Andrew", "Andreas"],
+  "prenoms": [
+    "André",
+    "Andrée",
+    "Andréa",
+    "Andy",
+    "Andrew",
+    "Andreas"
+  ],
   "titre_histoire": "Le Premier appelé",
   "histoire": "Pêcheur sur le lac de Tibériade, André est le premier à suivre Jésus, avant même son frère **Pierre**.",
   "pensee": "Et si on osait, nous aussi, répondre quand la vie nous fait signe ?",
-    "anecdote_titre": "La croix du drapeau écossais, c'est la sienne !",
+  "anecdote_titre": "La croix du drapeau écossais, c'est la sienne !",
   "anecdote": "Crucifié sur une croix en X, André est devenu le saint patron de l'**Écosse**… et des **pêcheurs**.",
-  "signification": "du grec __andreios__ : « courageux »"
+  "signification": "Du grec __andreios__, « courageux, viril ». Un prénom porté par les héros grecs… et par un apôtre !",
+  "caractere_titre": "Le caractère des André",
+  "traits": [
+    [
+      "Courageux",
+      "Fidèle à son prénom, il fonce quand il le faut."
+    ],
+    [
+      "Loyal",
+      "Un ami sur qui l'on peut **toujours** compter."
+    ],
+    [
+      "Généreux",
+      "Le cœur sur la main, comme un pêcheur qui partage."
+    ]
+  ]
 }
