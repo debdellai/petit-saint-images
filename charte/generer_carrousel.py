@@ -52,10 +52,10 @@ def main(src, outdir):
     size = 150 if len(n) <= 13 else 110 if len(n) <= 20 else 84
     ico = f'<div class="ico">{e(j["picto"])}</div>' if j.get('picto') else ''
     S = [
-      f'<div class="in"><div class="d">{e(date)}</div><div class="n" style="font-size:{size}px">{e(n)}</div><div class="t">Bonne fête à tous les<br><b>{e(", ".join(prenoms[:4]))}{"…" if len(prenoms)>4 else ""}</b></div></div><div class="x">Glissez pour découvrir son histoire ➜</div>',
+      f'<div class="in"><div class="d">{e(date)}</div><div class="n" style="font-size:{size}px">{e(n)}</div><div class="t">Bonne fête à tous les<br><b>{e(", ".join(prenoms[:4]))}{"…" if len(prenoms)>4 else ""}</b></div>' + (f'<div class="sep" style="margin:34px auto"></div><div class="t" style="font-size:28px;opacity:.88">Aussi fêtés ce jour : {e(", ".join(j["aussi_fetes"]))}</div>' if j.get("aussi_fetes") else '') + f'</div><div class="x">Glissez pour découvrir son histoire ➜</div>',
       f'<div class="in"><div class="d">{e(j.get("qui","Qui était-il ?"))}</div><div class="h">{e(j["titre_histoire"])}</div><div class="t">{b(j["histoire"])}</div><div class="sep"></div><div class="t" style="font-style:italic">{e(j["pensee"])}</div></div>',
       f'<div class="in">{ico}<div class="d">Le saviez-vous ?</div><div class="h" style="font-size:78px">{e(j["anecdote_titre"])}</div><div class="t">{b(j["anecdote"])}</div></div>',
-      f'<div class="in"><div class="d">Prénoms fêtés aujourd\'hui</div><div class="pr">{lp}</div><div class="sep"></div><div class="d" style="font-size:40px;margin-bottom:12px">Ce que ça veut dire</div><div class="t">{b(j["signification"])}</div>' + (f'<div class="t" style="margin-top:44px;font-size:27px;opacity:.85"><b>Aussi fêtés aujourd\'hui :</b> {e(", ".join(j["aussi_fetes"]))}</div>' if j.get("aussi_fetes") else '') + '</div>',
+      f'<div class="in"><div class="d">Prénoms fêtés aujourd\'hui</div><div class="pr">{lp}</div><div class="sep"></div><div class="d" style="font-size:40px;margin-bottom:12px">Ce que ça veut dire</div><div class="t">{b(j["signification"])}</div></div>',
       f'<div class="in"><div class="d">{e(j["caractere_titre"])}</div><div class="tr">' + ''.join(f'<div><span class="k">{e(t)}</span>{b(d)}</div>' for t, d in j["traits"]) + f'</div><div class="sep" style="margin:30px auto"></div><div class="t">Taguez votre <b>{e(j["prenom_principal"])}</b> {e(j.get("accord","préféré"))} 👇</div></div><div class="x">✦ Bonne fête à {e(j["bonne_fete_a"])} ✦</div>',
     ]
     os.makedirs(outdir, exist_ok=True)

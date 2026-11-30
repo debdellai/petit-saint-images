@@ -62,10 +62,10 @@ Si le jour n'est pas un saint mais une fête (Noël, Toussaint, Pâques…), gar
 - **Couleurs** : bleu nuit #14234a, or #e8c46e (petits titres, mots mis en valeur), ivoire #f6efe0 (texte).
 - **Polices** : Cormorant Garamond (date, titres, nom du saint), Inter (textes et prénoms).
 - **Contenu des slides**
-  1. **Couverture** : date en italique doré, nom du saint en très grand, « Bonne fête à tous les [4 premiers prénoms]… », en bas « Glissez pour découvrir son histoire ➜ ».
+  1. **Couverture** : date en italique doré, nom du saint en très grand, « Bonne fête à tous les [4 premiers prénoms]… », un trait doré puis en plus petit « Aussi fêtés ce jour : [2 ou 3 saints du Martyrologe] », en bas « Glissez pour découvrir son histoire ➜ ».
   2. **Qui était-il / elle ?** : un titre court et accrocheur (un surnom, une qualité), 1 ou 2 phrases d'histoire (max 160 caractères), un trait doré, la pensée spirituelle en italique.
   3. **Le saviez-vous ?** : l'anecdote en titre exclamatif (max 50 caractères), puis 1 ou 2 phrases d'explication (max 140 caractères), mots clés en or.
-  4. **Prénoms fêtés aujourd'hui** : la liste sur deux lignes, un trait doré, « Ce que ça veut dire » et la signification (1 ou 2 phrases, max 120 caractères), puis en petit « Aussi fêtés aujourd'hui : … » (2 ou 3 noms).
+  4. **Prénoms fêtés aujourd'hui** : la liste sur deux lignes, un trait doré, « Ce que ça veut dire » et la signification (1 ou 2 phrases, max 120 caractères).
   5. **Le caractère des [Prénom]** : 3 traits, chacun avec un mot en grand (doré) et une phrase courte (max 55 caractères), puis « Taguez votre [Prénom] préféré(e) 👇 », en bas « ✦ Bonne fête à tous les … ✦ ».
 - Sur Facebook, publier les 5 images en album (ou la slide 1 seule si besoin).
 
