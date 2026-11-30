@@ -1,0 +1,119 @@
+# Fiche de style : le post « saint du jour »
+
+Cette fiche suffit à elle seule pour produire chaque jour le post Facebook et Instagram, sans relire les échanges précédents. Elle s'appuie sur le post de référence du 30 novembre 2026 (saint André).
+
+## 1. Le projet en bref
+
+- **Quoi** : une publication par jour qui présente le saint ou la fête du jour (calendrier français des fêtes) et les prénoms fêtés avec leur signification.
+- **Où** : Facebook et Instagram, même contenu, hashtags adaptés.
+- **Ton** : un peu spirituel et fun. Chaleureux, bienveillant, jamais moralisateur ni bigot. Une pensée douce, un sourire, une anecdote qui surprend.
+- **Format** : carrousel de 4 slides carrées 1080 × 1080 + une légende.
+
+## 2. Méthode chaque jour
+
+1. **Trouver la fête du lendemain** (le post est préparé la veille) dans le calendrier français des fêtes : sources fiables comme nominis.cef.fr, ou le calendrier des postes. Vérifier deux sources en cas de doute.
+2. **Lister les prénoms fêtés** : le prénom principal, ses formes féminines et ses variantes courantes (4 à 7 prénoms, pas plus).
+3. **Trouver l'étymologie** du prénom principal (langue d'origine + sens en un ou deux mots).
+4. **Choisir l'anecdote fun** : un fait vrai, vérifiable et surprenant (patronage insolite, symbole connu, tradition, dicton, lien avec un objet du quotidien). Jamais d'invention.
+5. **Écrire la pensée spirituelle** : une question ou une phrase courte et ouverte, inspirée de la vie du saint, qui parle à tout le monde (croyant ou non).
+6. **Remplir le fichier JSON** du jour (voir section 5) et **générer les slides** avec `generer_carrousel.py`.
+7. **Écrire la légende** selon le modèle (section 3).
+8. **Relire** : orthographe, accords (saint ou sainte, il ou elle), dates, aucune invention.
+
+Si le jour n'est pas un saint mais une fête (Noël, Toussaint, Pâques…), garder la même structure : slide 2 « Que fête-t-on ? », prénoms liés (Noël, Noëlle…).
+
+## 3. La légende (modèle exact)
+
+```
+✨ Ce [jour] [date], on fête [saint / sainte X] ✨
+
+[2 ou 3 phrases sur sa vie, simples et vivantes.] [Une phrase de pensée douce, terminée par un emoji en lien avec l'histoire.]
+
+😉 Le saviez-vous ? [Anecdote fun en 1 ou 2 phrases, avec un emoji.]
+
+🕊️ Prénoms fêtés aujourd'hui
+[Prénom 1], [Prénom 2], [Prénom 3], …
+
+💡 Signification : du [langue] [mot d'origine], « [sens] ». [Petite chute légère, avec un emoji.]
+
+👉 Glissez pour découvrir son histoire !
+
+💬 Vous connaissez un(e) [Prénom] ? Taguez-les en commentaire pour leur souhaiter une belle fête 🎉
+
+[hashtags]
+```
+
+**Hashtags**
+- Instagram (8) : `#saintdujour #bonnefete #saint[nom] #[prenom] #prenom #signification #ephemeride #spiritualite` (`#sainte[nom]` pour une sainte, sans accent ni espace).
+- Facebook (3) : `#saintdujour #bonnefete #saint[nom]`.
+
+**Emojis** : toujours les repères ✨ 😉 🕊️ 💡 👉 💬 🎉, plus 2 ou 3 emojis libres liés au saint (🌊 🐟 💪…). Pas plus de 12 au total.
+
+**À éviter** : le jargon religieux, les sermons, les blagues moqueuses sur la foi, les faits non vérifiés, les dates de mort ou détails macabres mis en avant (mentionnés sobrement si c'est l'anecdote, comme la croix en X d'André).
+
+## 4. Le visuel (charte fixe)
+
+- **4 slides carrées 1080 × 1080**, numérotées 1/4 à 4/4 en haut à droite.
+- **Fond** : dégradé radial bleu nuit (#2c4a8c au centre vers #14234a), halo or doux en haut, cadre fin doré arrondi à 44 px du bord.
+- **Couleurs** : bleu nuit #14234a, or #e8c46e (petits titres, mots mis en valeur), ivoire #f6efe0 (texte).
+- **Polices** : Cormorant Garamond (date, titres, nom du saint), Inter (textes et prénoms).
+- **Contenu des slides**
+  1. **Couverture** : date en italique doré, nom du saint en très grand, « Bonne fête à tous les [4 premiers prénoms]… », en bas « Glissez pour découvrir son histoire ➜ ».
+  2. **Qui était-il / elle ?** : un titre court et accrocheur (un surnom, une qualité), 1 ou 2 phrases d'histoire (max 160 caractères), un trait doré, la pensée spirituelle en italique.
+  3. **Le saviez-vous ?** : l'anecdote en titre exclamatif (max 50 caractères), puis 1 ou 2 phrases d'explication (max 140 caractères), mots clés en or.
+  4. **Prénoms fêtés aujourd'hui** : la liste sur deux lignes, la signification, un trait doré, « Taguez votre [Prénom] préféré(e) et souhaitez-lui une belle fête ! », en bas « ✦ Bonne fête à tous les … ✦ ».
+- Sur Facebook, publier les 4 images en album (ou la slide 1 seule si besoin).
+
+## 5. Générer les slides
+
+Fichiers dans ce dossier : `generer_carrousel.py` (le gabarit) et `exemple-2026-11-30.json` (le modèle à copier).
+
+```
+python3 generer_carrousel.py jour.json dossier_de_sortie
+```
+
+Il faut google-chrome installé (rendu headless). Le script produit `slide-1.png` à `slide-4.png`.
+
+Champs du JSON :
+
+| Champ | Exemple (30 novembre) | Remarque |
+|---|---|---|
+| date_texte | Lundi 30 novembre | |
+| nom_saint | Saint André | « Sainte … » pour une sainte |
+| prenom_principal | André | |
+| accord | préféré | « préférée » pour un prénom féminin |
+| bonne_fete_a | tous les André(e)s | « toutes les Catherine » pour une sainte |
+| qui | Qui était-il ? | « Qui était-elle ? » ou « Que fête-t-on ? » |
+| prenoms | ["André", "Andrée", …] | 4 à 7 prénoms |
+| titre_histoire | Le Premier appelé | court, 3 à 5 mots |
+| histoire | Pêcheur sur le lac… frère **Pierre**. | `**mot**` = en or |
+| pensee | Et si on osait, nous aussi, … ? | une phrase |
+| anecdote_titre | La croix du drapeau écossais, c'est la sienne ! | |
+| anecdote | … patron de l'**Écosse**… | `**mot**` = en or |
+| signification | du grec __andreios__ : « courageux » | `__mot__` = italique |
+| picto (facultatif) | ⚓ | un emoji au-dessus de l'anecdote |
+
+## 6. Exemple de référence complet (30 novembre 2026)
+
+Légende Instagram :
+
+```
+✨ Ce lundi 30 novembre, on fête saint André ✨
+
+Simple pêcheur au bord du lac de Tibériade, André est le premier à avoir suivi Jésus, avant même son frère Pierre. On l'appelle d'ailleurs « le Premier appelé ». Une jolie invitation à oser répondre quand la vie nous fait signe 🌊
+
+😉 Le saviez-vous ? La croix blanche en X du drapeau écossais, c'est la sienne ! André est le saint patron de l'Écosse… et des pêcheurs 🐟
+
+🕊️ Prénoms fêtés aujourd'hui
+André, Andrée, Andréa, Andy, Andrew, Andreas
+
+💡 Signification : du grec andreios, « courageux, vaillant ». Un prénom qui a du cran 💪
+
+👉 Glissez pour découvrir son histoire !
+
+💬 Vous connaissez un André ou une Andréa ? Taguez-les en commentaire pour leur souhaiter une belle fête 🎉
+
+#saintdujour #bonnefete #saintandre #andre #prenom #signification #ephemeride #spiritualite
+```
+
+Slides de référence : `../styles/carrousel-2026-11-30-1.png` à `-4.png`.
