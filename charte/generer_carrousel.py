@@ -26,6 +26,11 @@ html,body{margin:0;width:1080px;height:1080px}
 .sep{width:120px;height:2px;background:#e8c46e;margin:40px auto;opacity:.8}
 .x{position:absolute;bottom:84px;left:0;right:0;font:500 26px Inter,sans-serif;color:#e8c46e}
 .pg{position:absolute;top:84px;right:96px;font:500 24px Inter,sans-serif;color:#e8c46e;opacity:.8}
+.card{width:100%;border:2px solid rgba(232,196,110,.55);border-radius:24px;padding:14px 34px;background:rgba(10,20,45,.35);text-align:left}
+.cr{display:grid;grid-template-columns:230px 1fr;gap:18px;padding:16px 0;font:400 29px/1.35 Inter,sans-serif;border-bottom:1px solid rgba(232,196,110,.25)}
+.cr:last-child{border-bottom:0}
+.cl{font:italic 500 34px/1.2 "Cormorant Garamond",serif;color:#e8c46e}
+.cr b{color:#e8c46e;font-weight:600}
 .ico{font-size:150px;line-height:1;margin-bottom:10px}
 .tr{display:flex;flex-direction:column;gap:26px;margin:20px 0 6px;width:100%}
 .tr div{font:400 32px/1.35 Inter,sans-serif}
@@ -39,6 +44,15 @@ def b(s):  # **mot** -> or, __mot__ -> italique
     parts, out2 = out.split('__'), ''
     for i, p in enumerate(parts): out2 += f'<i>{p}</i>' if i % 2 else p
     return out2
+
+def carte(j, lp):
+    c = j["carte"]
+    rows = [("Origine", c.get("origine")), ("Son voyage", c.get("voyage")), ("Autour du monde", c.get("monde")), ("En France", c.get("france"))]
+    rows = "".join(f'<div class="cr"><span class="cl">{e(t)}</span><span>{b(v)}</span></div>' for t, v in rows if v)
+    return (f'<div class="in" style="padding:0 110px"><div class="d">Carte d\'identité du prénom</div>'
+            f'<div class="h" style="font-size:110px;margin:6px 0 30px">{e(j["prenom_principal"])}</div>'
+            f'<div class="card">{rows}</div>'
+            f'<div class="t" style="margin-top:30px;font-size:28px;opacity:.88">Fêtés aujourd\'hui : {e(", ".join(j["prenoms"]))}</div></div>')
 
 def main(src, outdir):
     j = json.load(open(src, encoding='utf-8'))
@@ -55,7 +69,7 @@ def main(src, outdir):
       f'<div class="in"><div class="d">{e(date)}</div><div class="n" style="font-size:{size}px">{e(n)}</div><div class="t">Bonne fête à tous les<br><b>{e(", ".join(prenoms[:4]))}{"…" if len(prenoms)>4 else ""}</b></div>' + (f'<div class="sep" style="margin:34px auto"></div><div class="t" style="font-size:28px;opacity:.88">Aussi fêtés ce jour : {e(", ".join(j["aussi_fetes"]))}</div>' if j.get("aussi_fetes") else '') + f'</div><div class="x">Glissez pour découvrir son histoire ➜</div>',
       f'<div class="in"><div class="d">{e(j.get("qui","Qui était-il ?"))}</div><div class="h">{e(j["titre_histoire"])}</div><div class="t">{b(j["histoire"])}</div><div class="sep"></div><div class="t" style="font-style:italic">{e(j["pensee"])}</div></div>',
       f'<div class="in">{ico}<div class="d">Le saviez-vous ?</div><div class="h" style="font-size:78px">{e(j["anecdote_titre"])}</div><div class="t">{b(j["anecdote"])}</div></div>',
-      f'<div class="in"><div class="d">Prénoms fêtés aujourd\'hui</div><div class="pr">{lp}</div><div class="sep"></div><div class="d" style="font-size:40px;margin-bottom:12px">Ce que ça veut dire</div><div class="t">{b(j["signification"])}</div></div>',
+      carte(j, lp),
       f'<div class="in"><div class="d">{e(j["caractere_titre"])}</div><div class="tr">' + ''.join(f'<div><span class="k">{e(t)}</span>{b(d)}</div>' for t, d in j["traits"]) + f'</div><div class="sep" style="margin:30px auto"></div><div class="t">Taguez votre <b>{e(j["prenom_principal"])}</b> {e(j.get("accord","préféré"))} 👇</div></div><div class="x">✦ Bonne fête à {e(j["bonne_fete_a"])} ✦</div>',
     ]
     os.makedirs(outdir, exist_ok=True)
