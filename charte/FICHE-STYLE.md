@@ -12,7 +12,8 @@ Cette fiche suffit à elle seule pour produire chaque jour le post Facebook et I
 ## 2. Méthode chaque jour
 
 1. **Trouver la fête du lendemain** (le post est préparé la veille) dans le calendrier français des fêtes : sources fiables comme nominis.cef.fr, ou le calendrier des postes. Vérifier deux sources en cas de doute.
-2. **Lister les prénoms fêtés** : le prénom principal, ses formes féminines et ses variantes courantes (4 à 7 prénoms, pas plus).
+2. **Aussi fêtés aujourd'hui** : relever dans le Martyrologe romain (via nominis.cef.fr, rubrique des saints du jour) 2 ou 3 autres saints ou bienheureux de la date, de préférence ceux dont le prénom est porté aujourd'hui. Ne retenir que ceux confirmés par la source.
+2 bis. **Lister les prénoms fêtés** : le prénom principal, ses formes féminines et ses variantes courantes (4 à 7 prénoms, pas plus).
 3. **Trouver l'étymologie** du prénom principal (langue d'origine + sens en un ou deux mots) et **le caractère** traditionnellement associé au prénom : 3 traits positifs, tirés des livres et sites de prénoms (onomastique populaire). C'est présenté avec légèreté (« on dit des André qu'ils sont… »), jamais comme une vérité scientifique, et toujours bienveillant.
 4. **Choisir l'anecdote fun** : un fait vrai, vérifiable et surprenant (patronage insolite, symbole connu, tradition, dicton, lien avec un objet du quotidien). Jamais d'invention.
 5. **Écrire la pensée spirituelle** : une question ou une phrase courte et ouverte, inspirée de la vie du saint, qui parle à tout le monde (croyant ou non).
@@ -33,6 +34,7 @@ Si le jour n'est pas un saint mais une fête (Noël, Toussaint, Pâques…), gar
 
 🕊️ Prénoms fêtés aujourd'hui
 [Prénom 1], [Prénom 2], [Prénom 3], …
+🙏 Aussi fêtés aujourd'hui : saint(e) [X], saint(e) [Y]
 
 💡 Signification : du [langue] [mot d'origine], « [sens] ». [Petite chute légère, avec un emoji.]
 
@@ -63,7 +65,7 @@ Si le jour n'est pas un saint mais une fête (Noël, Toussaint, Pâques…), gar
   1. **Couverture** : date en italique doré, nom du saint en très grand, « Bonne fête à tous les [4 premiers prénoms]… », en bas « Glissez pour découvrir son histoire ➜ ».
   2. **Qui était-il / elle ?** : un titre court et accrocheur (un surnom, une qualité), 1 ou 2 phrases d'histoire (max 160 caractères), un trait doré, la pensée spirituelle en italique.
   3. **Le saviez-vous ?** : l'anecdote en titre exclamatif (max 50 caractères), puis 1 ou 2 phrases d'explication (max 140 caractères), mots clés en or.
-  4. **Prénoms fêtés aujourd'hui** : la liste sur deux lignes, un trait doré, « Ce que ça veut dire » et la signification (1 ou 2 phrases, max 120 caractères).
+  4. **Prénoms fêtés aujourd'hui** : la liste sur deux lignes, un trait doré, « Ce que ça veut dire » et la signification (1 ou 2 phrases, max 120 caractères), puis en petit « Aussi fêtés aujourd'hui : … » (2 ou 3 noms).
   5. **Le caractère des [Prénom]** : 3 traits, chacun avec un mot en grand (doré) et une phrase courte (max 55 caractères), puis « Taguez votre [Prénom] préféré(e) 👇 », en bas « ✦ Bonne fête à tous les … ✦ ».
 - Sur Facebook, publier les 5 images en album (ou la slide 1 seule si besoin).
 
@@ -94,6 +96,7 @@ Champs du JSON :
 | anecdote_titre | La croix du drapeau écossais, c'est la sienne ! | |
 | anecdote | … patron de l'**Écosse**… | `**mot**` = en or |
 | signification | Du grec __andreios__, « courageux, viril ». Un prénom porté… | `__mot__` = italique |
+| aussi_fetes | ["saint Tugdual (évêque breton)"] | 2 ou 3 saints du Martyrologe, vérifiés |
 | caractere_titre | Le caractère des André | « Le caractère des Catherine » |
 | traits | [["Courageux", "Fidèle à son prénom, il fonce quand il le faut."], …] | exactement 3 paires [mot, phrase] |
 | picto (facultatif) | ⚓ | un emoji au-dessus de l'anecdote |
