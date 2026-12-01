@@ -66,7 +66,7 @@ def main(src, outdir):
     size = 150 if len(n) <= 13 else 110 if len(n) <= 20 else 84
     ico = f'<div class="ico">{e(j["picto"])}</div>' if j.get('picto') else ''
     S = [
-      f'<div class="in"><div class="d">{e(date)}</div><div class="n" style="font-size:{size}px">{e(n)}</div><div class="t">Bonne fête à tous les<br><b>{e(", ".join(prenoms[:4]))}{"…" if len(prenoms)>4 else ""}</b></div>' + (f'<div class="sep" style="margin:34px auto"></div><div class="t" style="font-size:28px;opacity:.88">Aussi fêtés ce jour : {e(", ".join(j["aussi_fetes"]))}</div>' if j.get("aussi_fetes") else '') + f'</div><div class="x">Glissez pour découvrir son histoire ➜</div>',
+      f'<div class="in"><div class="d">{e(date)}</div><div class="n" style="font-size:{size}px">{e(n)}</div><div class="t">Bonne fête à {"toutes" if j.get("accord")=="préférée" else "tous"} les<br><b>{e(", ".join(prenoms[:4]))}{"…" if len(prenoms)>4 else ""}</b></div>' + (f'<div class="sep" style="margin:34px auto"></div><div class="t" style="font-size:28px;opacity:.88">Aussi fêtés ce jour : {e(", ".join(j["aussi_fetes"]))}</div>' if j.get("aussi_fetes") else '') + f'</div><div class="x">Glissez pour découvrir son histoire ➜</div>',
       f'<div class="in"><div class="d">{e(j.get("qui","Qui était-il ?"))}</div><div class="h">{e(j["titre_histoire"])}</div><div class="t">{b(j["histoire"])}</div><div class="sep"></div><div class="t" style="font-style:italic">{e(j["pensee"])}</div></div>',
       f'<div class="in">{ico}<div class="d">Le saviez-vous ?</div><div class="h" style="font-size:78px">{e(j["anecdote_titre"])}</div><div class="t">{b(j["anecdote"])}</div></div>',
       carte(j, lp),

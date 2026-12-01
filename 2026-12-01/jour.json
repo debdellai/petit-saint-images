@@ -1,0 +1,28 @@
+{
+  "date_texte": "Mardi 1er décembre",
+  "nom_saint": "Sainte Florence",
+  "prenom_principal": "Florence",
+  "accord": "préférée",
+  "bonne_fete_a": "toutes les Florence",
+  "qui": "Qui était-elle ?",
+  "prenoms": ["Florence", "Florance", "Florencia", "Fiorenza", "Flo"],
+  "titre_histoire": "Une rencontre qui change tout",
+  "histoire": "Convertie en Asie grâce à l'évêque **Hilaire**, alors en exil, Florence le suit jusqu'en **Poitou** et y consacre sa vie à Dieu.",
+  "pensee": "Et si une belle rencontre suffisait à faire fleurir toute une vie ?",
+  "anecdote_titre": "Florence Nightingale doit son prénom à une ville !",
+  "anecdote": "Née en **1820** à **Florence**, en Italie, la célèbre infirmière a reçu le nom de sa ville natale… et l'a rendu populaire.",
+  "picto": "🏛️",
+  "signification": "Du latin __florens__, « florissant, prospère ».",
+  "aussi_fetes": ["saint Éloi (orfèvre du roi Dagobert)", "saint Edmond Campion (jésuite martyr)", "saint Léonce (évêque de Fréjus)"],
+  "carte": {
+    "origine": "Du latin __florens__, « florissant, prospère ».",
+    "voyage": "Latin **Florentius / Florentia** → français **Florence**.",
+    "monde": "Fiorenza (italien), Florencia (espagnol), Florência (portugais), Florence (anglais)."
+  },
+  "caractere_titre": "Le caractère des Florence",
+  "traits": [
+    ["Douce", "Un sourire qui apaise tout le monde autour d'elle."],
+    ["Sage", "On vient volontiers lui demander **conseil**."],
+    ["Déterminée", "Quand elle a une idée, elle la fait fleurir !"]
+  ]
+}
