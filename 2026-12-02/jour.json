@@ -1,0 +1,28 @@
+{
+  "date_texte": "Mercredi 2 décembre",
+  "nom_saint": "Sainte Viviane",
+  "prenom_principal": "Viviane",
+  "accord": "préférée",
+  "bonne_fete_a": "toutes les Viviane",
+  "qui": "Qui était-elle ?",
+  "prenoms": ["Viviane", "Bibiane", "Viviana", "Vivian"],
+  "titre_histoire": "Fidèle jusqu'au bout",
+  "histoire": "Jeune Romaine du IVe siècle, Viviane, aussi appelée **Bibiane**, garde sa foi sous l'empereur **Julien**, comme ses parents et sa sœur.",
+  "pensee": "Et si la vraie force, c'était de rester fidèle à ce qu'on aime ?",
+  "anecdote_titre": "La patronne des lendemains de fête !",
+  "anecdote": "Invoquée pour les **maux de tête**, elle est, selon la tradition, la patronne de ceux qui ont trop fêté la veille…",
+  "picto": "🥂",
+  "signification": "Du latin __vivus__, « vivant ».",
+  "aussi_fetes": ["saint Chromace (évêque d'Aquilée)", "bienheureux Jean Ruusbroec (mystique flamand)", "bienheureux Raphaël Chyliński (franciscain)"],
+  "carte": {
+    "origine": "Du latin __vivus__, « vivant », via le nom romain __Vivianus__.",
+    "voyage": "Latin **Vivianus / Viviana** → français **Viviane**.",
+    "monde": "Viviana (italien), Bibiana (espagnol), Vivian (anglais)."
+  },
+  "caractere_titre": "Le caractère des Viviane",
+  "traits": [
+    ["Pétillante", "Fidèle à son prénom, elle déborde de **vie**."],
+    ["Loyale", "Une amie sur qui l'on peut toujours compter."],
+    ["Généreuse", "Elle partage son énergie avec tout le monde."]
+  ]
+}
