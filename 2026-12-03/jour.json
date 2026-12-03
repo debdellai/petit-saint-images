@@ -1,0 +1,28 @@
+{
+  "date_texte": "Jeudi 3 décembre",
+  "nom_saint": "Saint François Xavier",
+  "prenom_principal": "Xavier",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Xavier",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Xavier", "Xavière", "François-Xavier", "Javier", "Xabier"],
+  "titre_histoire": "L'apôtre des Indes",
+  "histoire": "Né en **Navarre**, compagnon d'Ignace de Loyola, il part porter l'Évangile en **Inde**, puis jusqu'au **Japon**.",
+  "pensee": "Et si on osait, nous aussi, aller un peu plus loin que d'habitude ?",
+  "anecdote_titre": "Patron des missions… avec Thérèse !",
+  "anecdote": "Il partage ce titre avec **Thérèse de Lisieux**, qui n'a jamais quitté son **carmel**.",
+  "picto": "🧭",
+  "signification": "Du basque __etxe berri__, « maison neuve ».",
+  "aussi_fetes": ["saint Sophonie (prophète)", "saint Birin (apôtre du Wessex)", "saint Lucius (ermite à Coire)"],
+  "carte": {
+    "origine": "Du basque __etxe berri__, « maison neuve » : le nom du château natal du saint.",
+    "voyage": "Basque **Xabier** → village et château de **Xavier** → prénom **Xavier**.",
+    "monde": "Javier (espagnol), Xabier (basque), Saverio (italien), Xavier (catalan, portugais)."
+  },
+  "caractere_titre": "Le caractère des Xavier",
+  "traits": [
+    ["Aventurier", "Comme son saint, il aime aller **plus loin**."],
+    ["Persévérant", "Quand il a un projet, il ne lâche rien."],
+    ["Chaleureux", "Partout où il passe, il se fait des amis."]
+  ]
+}
