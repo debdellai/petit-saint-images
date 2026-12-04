@@ -1,0 +1,28 @@
+{
+  "date_texte": "Vendredi 4 décembre",
+  "nom_saint": "Sainte Barbe",
+  "prenom_principal": "Barbara",
+  "accord": "préférée",
+  "bonne_fete_a": "toutes les Barbara",
+  "qui": "Qui était-elle ?",
+  "prenoms": ["Barbara", "Barbe", "Barberine", "Barbra"],
+  "titre_histoire": "La jeune fille de la tour",
+  "histoire": "Selon la légende, enfermée dans une **tour** par son père, elle y fait percer **trois fenêtres**, en signe de sa foi.",
+  "pensee": "Et si on ouvrait, nous aussi, une fenêtre de plus vers la lumière ?",
+  "anecdote_titre": "Patronne des pompiers !",
+  "anecdote": "Et aussi des **mineurs** et des **artilleurs** : chaque 4 décembre, les casernes la fêtent.",
+  "picto": "🔥",
+  "signification": "Du grec __barbaros__, « étrangère ». Une sainte venue d'ailleurs… et adoptée partout !",
+  "aussi_fetes": ["saint Jean Damascène (docteur de l'Église)", "saint Osmond (évêque de Salisbury)", "saint Bernard (évêque de Parme)"],
+  "carte": {
+    "origine": "Du grec __barbaros__, « étranger, qui ne parle pas grec ».",
+    "voyage": "Grec **barbaros** → latin **Barbara** → français **Barbe** et **Barbara**.",
+    "monde": "Barbara (anglais, italien, polonais), Bárbara (espagnol), Varvara (russe), Barbora (tchèque), Barbro (suédois)."
+  },
+  "caractere_titre": "Le caractère des Barbara",
+  "traits": [
+    ["Indépendante", "Elle suit sa route, même face aux **murs**."],
+    ["Courageuse", "Comme sa sainte, elle ne craint pas le feu."],
+    ["Généreuse", "Toujours là pour réchauffer les cœurs."]
+  ]
+}
