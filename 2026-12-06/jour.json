@@ -1,0 +1,39 @@
+{
+  "date_texte": "Dimanche 6 décembre",
+  "nom_saint": "Saint Nicolas",
+  "prenom_principal": "Nicolas",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Nicolas et Nicole",
+  "qui": "Qui était-il ?",
+  "prenoms": [
+    "Nicolas",
+    "Nicole",
+    "Nicolette",
+    "Colin",
+    "Colas",
+    "Nico"
+  ],
+  "titre_histoire": "L'évêque au grand cœur",
+  "histoire": "Évêque de **Myre**, en actuelle Turquie, au IVe siècle, il consacre sa vie aux **pauvres**, aux orphelins et aux malades.",
+  "pensee": "Et si on offrait, nous aussi, un peu de douceur sans rien attendre en retour ?",
+  "anecdote_titre": "Le Père Noël, c'est (un peu) lui !",
+  "anecdote": "Devenu **Sinterklaas** aux Pays-Bas, il a suivi les émigrés en Amérique… pour devenir **Santa Claus**.",
+  "picto": "🎁",
+  "signification": "Du grec __nikê__, « victoire », et __laos__, « peuple ». Un prénom de vainqueur… au cœur tendre !",
+  "aussi_fetes": [
+    "sainte Asella (vierge à Rome)",
+    "sainte Denise (martyre en Afrique)",
+    "saint Pierre Pascal (évêque de Jaén)"
+  ],
+  "carte": {
+    "origine": "Du grec __nikê__ (victoire) et __laos__ (peuple) : « la victoire du peuple ».",
+    "voyage": "Grec **Nikolaos** → latin **Nicolaus** → français **Nicolas**.",
+    "monde": "Nicholas (anglais), Nicola (italien), Nicolás (espagnol), Klaus (allemand), Nikolaï (russe)."
+  },
+  "caractere_titre": "Le caractère des Nicolas",
+  "traits": [
+    ["Généreux", "Comme son saint, il a le **cœur sur la main**."],
+    ["Sociable", "Toujours partant pour une bonne tablée."],
+    ["Déterminé", "Fidèle à son prénom, il vise la victoire !"]
+  ]
+}
