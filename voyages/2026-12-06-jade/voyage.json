@@ -1,0 +1,28 @@
+{
+ "prenom": "Jade",
+ "accroche": "Une pierre précieuse au nom… très **inattendu** !",
+ "etapes": [
+  {
+   "etiquette": "Étape 1 · D'où vient-il ?",
+   "titre": "La pierre des flancs",
+   "texte": "De l'espagnol __piedra de la ijada__, « pierre des **flancs** » (attesté en 1569), lui-même du latin __ilia__, « ventre »."
+  },
+  {
+   "etiquette": "Étape 2 · Pourquoi ce nom ?",
+   "titre": "Un remède venu d'Amérique",
+   "texte": "Les **conquistadors** la nomment ainsi car les peuples d'Amérique la croyaient protectrice contre les **coliques des reins**."
+  },
+  {
+   "etiquette": "Étape 3 · L'arrivée en France",
+   "titre": "Une erreur d'article !",
+   "texte": "En 1633, on dit **l'éjade**. Puis le « é » est confondu avec l'article : vers 1661, le mot devient **le jade**."
+  },
+  {
+   "etiquette": "Étape 4 · Aujourd'hui",
+   "titre": "De la pierre au berceau",
+   "texte": "Devenue prénom, **Jade** est le **2ᵉ prénom féminin** donné en France en 2025, avec environ **2 900 naissances** (Insee)."
+  }
+ ],
+ "monde": "**Giada** (italien), **Jada** (anglais), **Jade** (anglais, espagnol, portugais), et en chinois, la pierre se dit **yù**.",
+ "question": "Et vous, quelle pierre précieuse ferait un joli prénom ?"
+}
