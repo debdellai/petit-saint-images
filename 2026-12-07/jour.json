@@ -1,0 +1,47 @@
+{
+  "date_texte": "Lundi 7 décembre",
+  "nom_saint": "Saint Ambroise",
+  "prenom_principal": "Ambroise",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Ambroise et Ambroisine",
+  "qui": "Qui était-il ?",
+  "prenoms": [
+    "Ambroise",
+    "Ambroisine",
+    "Ambrosine",
+    "Ambrose",
+    "Ambrosio"
+  ],
+  "titre_histoire": "Élu par la foule !",
+  "histoire": "Gouverneur à **Milan**, il n'était même pas baptisé quand la foule l'a réclamé comme évêque en 374. Il baptisera saint **Augustin**.",
+  "pensee": "Et si on accueillait, nous aussi, les surprises que la vie nous réserve ?",
+  "anecdote_titre": "Le saint patron des apiculteurs !",
+  "anecdote": "Selon la légende, bébé, un essaim d'**abeilles** s'est posé sur sa bouche sans le piquer : signe d'une parole douce comme le **miel**.",
+  "picto": "🐝",
+  "signification": "Du grec __ambrosios__, « immortel ». Comme l'ambroisie, la nourriture des dieux !",
+  "aussi_fetes": [
+    "sainte Fare (abbesse)",
+    "saint Charles Garnier (martyr au Canada)",
+    "sainte Marie-Joseph Rossello"
+  ],
+  "carte": {
+    "origine": "Du grec __ambrosios__, « immortel », de la même famille que l'__ambroisie__ des dieux.",
+    "voyage": "Grec **Ambrosios** → latin **Ambrosius** → français **Ambroise**.",
+    "monde": "Ambrose (anglais), Ambrogio (italien), Ambrosio (espagnol), Ambrósio (portugais), Ambroży (polonais)."
+  },
+  "caractere_titre": "Le caractère des Ambroise",
+  "traits": [
+    [
+      "Éloquent",
+      "Il a toujours le **mot juste**, et doux comme le miel."
+    ],
+    [
+      "Généreux",
+      "Prêt à partager son pot de miel avec tous."
+    ],
+    [
+      "Réfléchi",
+      "Il prend le temps de peser chaque décision."
+    ]
+  ]
+}
