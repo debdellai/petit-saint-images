@@ -1,0 +1,39 @@
+{
+  "date_texte": "Mardi 8 décembre",
+  "nom_saint": "L'Immaculée Conception",
+  "prenom_principal": "Conception",
+  "accord": "préférée",
+  "bonne_fete_a": "toutes les Conception et Conchita",
+  "qui": "Que fête-t-on ?",
+  "prenoms": [
+    "Conception",
+    "Concepción",
+    "Conchita",
+    "Concha",
+    "Concetta",
+    "Immaculée"
+  ],
+  "titre_histoire": "Marie, toute pure",
+  "histoire": "On fête **Marie**, mère de Jésus, préservée de tout péché dès sa conception. Un dogme proclamé un 8 décembre, en **1854**.",
+  "pensee": "Et si on regardait chacun avec des yeux neufs, comme au tout premier jour ?",
+  "anecdote_titre": "Les lumignons de Lyon, c'est pour elle !",
+  "anecdote": "Le 8 décembre **1852**, la pluie menace la bénédiction de la Vierge de **Fourvière** : les Lyonnais allument des bougies aux fenêtres.",
+  "picto": "🕯️",
+  "signification": "Du latin __conceptio__, « action de concevoir ». Un prénom qui célèbre la vie dès son tout début !",
+  "aussi_fetes": [
+    "saint Romaric (abbé de Remiremont)",
+    "saint Thibaut (abbé cistercien)",
+    "saint Euchaire (évêque de Trèves)"
+  ],
+  "carte": {
+    "origine": "Du latin __conceptio__, « action de concevoir », de __concipere__, « concevoir ».",
+    "voyage": "Latin **conceptio** → espagnol **Concepción** (et **Conchita**) → français **Conception**.",
+    "monde": "Concepción (espagnol), Concetta (italien), Conceição (portugais), Concepta (irlandais)."
+  },
+  "caractere_titre": "Le caractère des Conception",
+  "traits": [
+    ["Lumineuse", "Elle éclaire une pièce comme un **lumignon**."],
+    ["Douce", "Toujours un mot tendre pour chacun."],
+    ["Fidèle", "Elle tient ses promesses, contre vents et marées."]
+  ]
+}
