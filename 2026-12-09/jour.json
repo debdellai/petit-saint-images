@@ -1,0 +1,32 @@
+{
+  "date_texte": "Mercredi 9 décembre",
+  "nom_saint": "Saint Pierre Fourier",
+  "prenom_principal": "Pierre",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Pierre et Pierrette",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Pierre", "Pierrette", "Pierrick", "Peter", "Pedro", "Pietro"],
+  "titre_histoire": "Le curé des écoles",
+  "histoire": "Curé de **Mattaincourt**, dans les Vosges, il fonde avec **Alix Le Clerc** des écoles gratuites pour les filles. Une audace pour l'époque !",
+  "pensee": "Et si on offrait, nous aussi, un peu de notre savoir à qui en a besoin ?",
+  "anecdote_titre": "Un curé qui a ouvert une banque !",
+  "anecdote": "À **Mattaincourt**, il crée une caisse où ses paroissiens peuvent emprunter **sans intérêts**.",
+  "picto": "💰",
+  "signification": "Du grec __petros__, « pierre, rocher ». Le surnom donné par Jésus à l'apôtre Simon… solide comme un roc !",
+  "aussi_fetes": [
+    "saint Juan Diego (voyant de Guadalupe)",
+    "sainte Léocadie (martyre à Tolède)",
+    "sainte Valérie (martyre à Limoges)"
+  ],
+  "carte": {
+    "origine": "Du grec __petros__, « pierre », qui traduit l'araméen __kepha__, surnom de l'apôtre Simon.",
+    "voyage": "Araméen **Kepha** → grec **Petros** → latin **Petrus** → français **Pierre**.",
+    "monde": "Peter (anglais), Pedro (espagnol), Pietro (italien), Piotr (polonais), Pieter (néerlandais)."
+  },
+  "caractere_titre": "Le caractère des Pierre",
+  "traits": [
+    ["Solide", "Comme son prénom : on peut compter sur lui."],
+    ["Fiable", "Il tient parole, **toujours**."],
+    ["Généreux", "Il partage sans compter, comme son saint patron."]
+  ]
+}
