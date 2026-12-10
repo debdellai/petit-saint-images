@@ -1,0 +1,32 @@
+{
+  "date_texte": "Jeudi 10 décembre",
+  "nom_saint": "Saint Romaric",
+  "prenom_principal": "Romaric",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Romaric et Romary",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Romaric", "Romary", "Romarico", "Romarica"],
+  "titre_histoire": "Le noble devenu moine",
+  "histoire": "Seigneur à la cour des rois **mérovingiens**, il quitte tout pour devenir moine, puis fonde avec saint **Amé** un monastère sur ses terres.",
+  "pensee": "Et si on osait, nous aussi, laisser ce qui nous encombre pour l'essentiel ?",
+  "anecdote_titre": "Une ville des Vosges porte son nom !",
+  "anecdote": "**Remiremont** vient du latin __Romarici Mons__, « le mont de **Romaric** ».",
+  "picto": "⛰️",
+  "signification": "Du germanique __hrom__, « gloire », et __ric__, « puissant ». Un prénom qui a fière allure !",
+  "aussi_fetes": [
+    "sainte Eulalie (martyre à Mérida)",
+    "sainte Julie (sa compagne)",
+    "saint Melchiade (pape)"
+  ],
+  "carte": {
+    "origine": "Du germanique __hrom__, « gloire », et __ric__, « puissant, roi ».",
+    "voyage": "Germanique **Hromric** → latin **Romaricus** → français **Romaric**.",
+    "monde": "Romarico, Romarica (espagnol), Romaricus (latin), Romary."
+  },
+  "caractere_titre": "Le caractère des Romaric",
+  "traits": [
+    ["Déterminé", "Quand il a choisi sa voie, il s'y tient."],
+    ["Loyal", "Un ami fidèle, **toujours** présent."],
+    ["Généreux", "Comme son saint, il sait partager."]
+  ]
+}
