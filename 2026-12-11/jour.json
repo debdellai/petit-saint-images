@@ -1,0 +1,32 @@
+{
+  "date_texte": "Vendredi 11 décembre",
+  "nom_saint": "Saint Daniel",
+  "prenom_principal": "Daniel",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Daniel et Danièle",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Daniel", "Danièle", "Danielle", "Daniela", "Dany", "Dan"],
+  "titre_histoire": "Le moine perché",
+  "histoire": "Moine dès **12 ans**, inspiré par saint **Siméon le Stylite**, il s'installe sur une colonne près de **Constantinople**.",
+  "pensee": "Et si on prenait, nous aussi, un peu de hauteur sur nos soucis du jour ?",
+  "anecdote_titre": "33 ans perché sur une colonne !",
+  "anecdote": "Il y a vécu **33 ans**, sous la pluie et la neige… et même des **empereurs** sont venus le consulter.",
+  "picto": "🏛️",
+  "signification": "De l'hébreu __Daniyyel__, « Dieu est mon juge ». Le prénom d'un célèbre prophète de la Bible !",
+  "aussi_fetes": [
+    "saint Damase (pape)",
+    "saints Fuscien, Victoric et Gentien (martyrs à Amiens)",
+    "saint Sabin (évêque de Plaisance)"
+  ],
+  "carte": {
+    "origine": "De l'hébreu __Daniyyel__, « Dieu est mon juge ».",
+    "voyage": "Hébreu **Daniyyel** → grec **Daniêl** → latin **Daniel** → français **Daniel**.",
+    "monde": "Daniele (italien), Daniil (russe), Dániel (hongrois), Danilo (serbe)."
+  },
+  "caractere_titre": "Le caractère des Daniel",
+  "traits": [
+    ["Sage", "Il réfléchit avant d'agir, et on l'écoute."],
+    ["Persévérant", "Quand il s'accroche, c'est pour **longtemps**."],
+    ["Chaleureux", "Toujours là pour accueillir les autres."]
+  ]
+}
