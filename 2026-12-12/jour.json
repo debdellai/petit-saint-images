@@ -1,0 +1,47 @@
+{
+  "date_texte": "Samedi 12 décembre",
+  "nom_saint": "Sainte Jeanne de Chantal",
+  "prenom_principal": "Chantal",
+  "accord": "préférée",
+  "bonne_fete_a": "toutes les Chantal",
+  "qui": "Qui était-elle ?",
+  "prenoms": [
+    "Chantal",
+    "Chantale",
+    "Chantalle",
+    "Marie-Chantal",
+    "Jeanne-Françoise"
+  ],
+  "titre_histoire": "Une veuve au grand cœur",
+  "histoire": "Veuve à **28 ans** avec quatre enfants, elle rencontre **François de Sales** et fonde avec lui l'ordre de la **Visitation**, à Annecy.",
+  "pensee": "Et si une épreuve pouvait, elle aussi, ouvrir un nouveau chemin ?",
+  "anecdote_titre": "La grand-mère de Madame de Sévigné !",
+  "anecdote": "La célèbre épistolière **Marie de Rabutin-Chantal**, marquise de Sévigné, était sa **petite-fille**.",
+  "picto": "✒️",
+  "signification": "De l'occitan ancien __cantal__, « pierre ». Un prénom solide comme le roc !",
+  "aussi_fetes": [
+    "Notre-Dame de Guadalupe (Mexique)",
+    "saint Corentin (1er évêque de Quimper)",
+    "saint Finnian (abbé de Clonard, Irlande)"
+  ],
+  "carte": {
+    "origine": "De l'occitan ancien __cantal__, « pierre », d'où « lieu pierreux ».",
+    "voyage": "Occitan **cantal** → nom de lieu **Chantal** → prénom **Chantal**, en l'honneur de la sainte.",
+    "monde": "Chantal (néerlandais, anglais), Chantelle et Chantel (anglais), Shantel (américain)."
+  },
+  "caractere_titre": "Le caractère des Chantal",
+  "traits": [
+    [
+      "Tendre",
+      "Douce et sensible, elle a le cœur sur la main."
+    ],
+    [
+      "Déterminée",
+      "Quand il le faut, elle garde le cap."
+    ],
+    [
+      "Optimiste",
+      "Elle voit toujours le verre à moitié **plein**."
+    ]
+  ]
+}
