@@ -1,0 +1,33 @@
+{
+ "prenom": "Liam",
+ "accroche": "Le petit cousin **irlandais** de… Guillaume !",
+ "etapes": [
+  {
+   "etiquette": "Étape 1 · D'où vient-il ?",
+   "titre": "Volonté et casque",
+   "texte": "Du germanique **Wilhelm**, formé de __wil__, « **volonté** », et __helm__, « **casque** » : un protecteur décidé."
+  },
+  {
+   "etiquette": "Étape 2 · Chez les Francs",
+   "titre": "Il devient Guillaume",
+   "texte": "Après l'empire franc, il devient **Guillaume** en Île-de-France et **Willaume** en Normandie et en Picardie."
+  },
+  {
+   "etiquette": "Étape 3 · Cap sur l'Angleterre",
+   "titre": "1066, la grande traversée",
+   "texte": "Avec la **conquête normande**, la forme normande passe la Manche, devient **William** et s'impose vite en Angleterre."
+  },
+  {
+   "etiquette": "Étape 4 · L'escale irlandaise",
+   "titre": "De Uilliam à Liam",
+   "texte": "Les Anglo-Normands l'apportent en Irlande au XIIᵉ siècle : **Uilliam**, puis sa forme courte **Liam**, établie vers **1900**."
+  },
+  {
+   "etiquette": "Étape 5 · Retour en France",
+   "titre": "La boucle est bouclée",
+   "texte": "Le cousin irlandais de Guillaume revient chez nous : **16ᵉ prénom** de garçon en 2025, avec **2 365 naissances** (Insee)."
+  }
+ ],
+ "monde": "**Wilhelm** (allemand), **Willem** (néerlandais), **Guglielmo** (italien), **Guillermo** (espagnol), **Gwilym** (gallois).",
+ "question": "Et vous, team Guillaume, William ou Liam ?"
+}
