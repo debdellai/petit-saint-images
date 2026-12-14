@@ -1,0 +1,33 @@
+{
+  "date_texte": "Lundi 14 décembre",
+  "nom_saint": "Saint Jean de la Croix",
+  "prenom_principal": "Jean",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Jean",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Jean", "Juan", "Yann", "Johan", "Jan", "Ivan"],
+  "titre_histoire": "Le poète de la nuit",
+  "histoire": "Carme espagnol, ami de **Thérèse d'Avila**, il réforme le Carmel avec elle. Poète mystique, il est **docteur de l'Église**.",
+  "pensee": "Et si nos nuits les plus sombres préparaient une aube ?",
+  "anecdote_titre": "Ses plus beaux vers, il les a écrits de tête !",
+  "anecdote": "Enfermé à **Tolède**, sans papier, il apprend ses poèmes **par cœur** et ne les écrit qu'après son évasion.",
+  "picto": "📜",
+  "signification": "De l'hébreu __Yohanan__, « Dieu fait grâce ». Un prénom tout simple… et plein de grâce !",
+  "aussi_fetes": [
+    "saint Venance Fortunat (évêque de Poitiers, poète)",
+    "saint Nicaise et sainte Eutropie (martyrs de Reims)",
+    "saint Folquin (évêque de Thérouanne)"
+  ],
+  "carte": {
+    "origine": "De l'hébreu __Yohanan__, « Dieu fait grâce ».",
+    "voyage": "Hébreu **Yohanan** → grec **Iôannês** → latin **Iohannes** → français **Jean**.",
+    "monde": "John (anglais), Juan (espagnol), Giovanni (italien), Johann (allemand), João (portugais).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Jean",
+  "traits": [
+    ["Réfléchi", "Il prend le temps avant de se lancer."],
+    ["Fidèle", "En amitié, il est là pour **longtemps**."],
+    ["Sensible", "Un cœur de poète, comme son saint patron."]
+  ]
+}
