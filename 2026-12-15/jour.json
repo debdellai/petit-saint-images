@@ -1,0 +1,47 @@
+{
+  "date_texte": "Mardi 15 décembre",
+  "nom_saint": "Sainte Ninon",
+  "prenom_principal": "Ninon",
+  "accord": "préférée",
+  "bonne_fete_a": "toutes les Ninon",
+  "qui": "Qui était-elle ?",
+  "prenoms": [
+    "Ninon",
+    "Nino",
+    "Nina",
+    "Ninette"
+  ],
+  "titre_histoire": "L'apôtre de la Géorgie",
+  "histoire": "Venue de Cappadoce au IVe siècle, elle guérit la reine **Nana**. Le roi se convertit : la **Géorgie** devient chrétienne.",
+  "pensee": "Et si la douceur était la plus tenace des forces ?",
+  "anecdote_titre": "La croix géorgienne, c'est la sienne !",
+  "anecdote": "Selon la légende, sa croix de **vigne** était nouée avec ses **propres cheveux**. Elle symbolise l'Église géorgienne.",
+  "picto": "🍇",
+  "signification": "Diminutif d'Anne, de l'hébreu __Hannah__, « grâce ». Un petit prénom plein de grâce !",
+  "aussi_fetes": [
+    "saint Mesmin (abbé de Micy, près d'Orléans)",
+    "sainte Virginie Centurione Bracelli (Gênes)",
+    "sainte Marie-Crucifiée Di Rosa (Brescia)"
+  ],
+  "carte": {
+    "origine": "Diminutif d'Anne, de l'hébreu __Hannah__, « grâce ».",
+    "voyage": "Hébreu **Hannah** → latin **Anna** → français **Anne** → diminutif **Ninon**.",
+    "monde": "Nino (géorgien), Nina (russe), Anouk (néerlandais), Annie (anglais).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Ninon",
+  "traits": [
+    [
+      "Douce",
+      "Un sourire tendre qui apaise tout le monde."
+    ],
+    [
+      "Enjouée",
+      "Avec elle, la bonne humeur est **contagieuse**."
+    ],
+    [
+      "Déterminée",
+      "Douce, oui… mais elle va au bout de ses idées !"
+    ]
+  ]
+}
