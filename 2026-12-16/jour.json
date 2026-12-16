@@ -1,0 +1,48 @@
+{
+  "date_texte": "Mercredi 16 décembre",
+  "nom_saint": "Sainte Alice",
+  "prenom_principal": "Alice",
+  "accord": "préférée",
+  "bonne_fete_a": "toutes les Alice",
+  "qui": "Qui était-elle ?",
+  "prenoms": [
+    "Alice",
+    "Alix",
+    "Adélaïde",
+    "Alicia",
+    "Alison"
+  ],
+  "titre_histoire": "L'impératrice au grand cœur",
+  "histoire": "Reine d'Italie au Xe siècle, elle épouse **Othon Ier** et devient **impératrice**. Elle finit sa vie au service des pauvres.",
+  "pensee": "Et si la vraie noblesse, c'était le cœur ?",
+  "anecdote_titre": "Elle s'est évadée de prison !",
+  "anecdote": "Retenue **quatre mois** au château de **Garda**, elle s'échappe et se cache dans les **marais** avant d'être sauvée.",
+  "picto": "🗝️",
+  "signification": "Forme d'Adélaïde, du germanique __adal__, « noble », et __heid__, « nature ». Un prénom tout en élégance !",
+  "aussi_fetes": [
+    "saint Aggée (prophète de la Bible)",
+    "saint Adon (évêque de Vienne)",
+    "saint Évrard (fondateur de l'abbaye de Cysoing)"
+  ],
+  "carte": {
+    "origine": "Du germanique __adal__ (noble) et __heid__ (nature, sorte).",
+    "voyage": "Germanique **Adalheid** → **Adélaïde** → ancien français **Aalis** → **Alix** et **Alice**.",
+    "monde": "Alice (anglais), Alicia (espagnol), Adelheid (allemand), Alicja (polonais), Alisa (russe).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Alice",
+  "traits": [
+    [
+      "Curieuse",
+      "Elle veut tout comprendre, tout découvrir."
+    ],
+    [
+      "Créative",
+      "Une imagination qui ouvre des **mondes** entiers."
+    ],
+    [
+      "Volontaire",
+      "Douce en apparence, mais elle sait ce qu'elle veut !"
+    ]
+  ]
+}
