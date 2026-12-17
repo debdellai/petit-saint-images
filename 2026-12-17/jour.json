@@ -1,0 +1,48 @@
+{
+  "date_texte": "Jeudi 17 décembre",
+  "nom_saint": "Saint Gaël",
+  "prenom_principal": "Gaël",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Gaël(le)s",
+  "qui": "Qui était-il ?",
+  "prenoms": [
+    "Gaël",
+    "Gaëlle",
+    "Judicaël",
+    "Gaëla",
+    "Gaëlig"
+  ],
+  "titre_histoire": "Le roi devenu moine",
+  "histoire": "Roi breton au VIIe siècle, **Judicaël** fait la paix avec **Dagobert**, puis quitte son trône pour devenir moine à **Gaël**.",
+  "pensee": "Et si la vraie grandeur, c'était de savoir lâcher prise ?",
+  "anecdote_titre": "Il a refusé la table du roi Dagobert !",
+  "anecdote": "Trouvant la cour trop **frivole**, il préfère aller chez **Dadon**, le futur **saint Ouen**.",
+  "picto": "👑",
+  "signification": "Lié à __Judicaël__, du vieux breton __iudd__, « seigneur », et __hael__, « généreux ». Un prénom qui a du cœur !",
+  "aussi_fetes": [
+    "saint Jean de Matha (fondateur des Trinitaires)",
+    "saint Sturmi (premier abbé de Fulda)",
+    "sainte Wivine (abbesse de Grand-Bigard)"
+  ],
+  "carte": {
+    "origine": "Lié à Judicaël, du vieux breton __iudd__ (seigneur) et __hael__ (généreux).",
+    "voyage": "Vieux breton **Iudicael** → **Judicaël**, fêté au calendrier sous le nom de **Gaël**.",
+    "monde": "Gael (espagnol, anglais), Yezekael et Judikael (breton), Gaëlle (au féminin).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Gaël",
+  "traits": [
+    [
+      "Généreux",
+      "Fidèle à son prénom : il aime **partager**."
+    ],
+    [
+      "Indépendant",
+      "Il trace sa route, à sa façon."
+    ],
+    [
+      "Créatif",
+      "Toujours une idée originale en réserve !"
+    ]
+  ]
+}
