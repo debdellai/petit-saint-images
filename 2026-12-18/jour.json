@@ -1,0 +1,47 @@
+{
+  "date_texte": "Vendredi 18 décembre",
+  "nom_saint": "Saint Gatien",
+  "prenom_principal": "Gatien",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Gatien(ne)s",
+  "qui": "Qui était-il ?",
+  "prenoms": [
+    "Gatien",
+    "Gatienne",
+    "Gassien",
+    "Rufus",
+    "Auxence"
+  ],
+  "titre_histoire": "Le premier évêque de Tours",
+  "histoire": "Envoyé de Rome vers 250, **Gatien** fonde l'Église de **Tours** et y annonce l'Évangile près de **50 ans**.",
+  "pensee": "Et si la patience était la plus belle des forces ?",
+  "anecdote_titre": "La cathédrale de Tours porte son nom !",
+  "anecdote": "D'abord dédiée à **saint Maurice**, elle est aujourd'hui la **cathédrale Saint-Gatien**.",
+  "picto": "⛪",
+  "signification": "Du latin __Gatianus__, le nom du premier évêque de Tours. Son sens exact reste un joli mystère !",
+  "aussi_fetes": [
+    "saints Rufus et Zosime (martyrs à Philippes)",
+    "saint Auxence (évêque de Mopsueste)"
+  ],
+  "carte": {
+    "origine": "Du latin __Gatianus__ ; sens discuté, parfois rapproché de __gratia__ (grâce).",
+    "voyage": "Latin **Gatianus** → **Gassien** au Moyen Âge (Blésois) → français **Gatien**.",
+    "monde": "Gatianus (latin), Gatian (anglais), Gatienne (au féminin).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Gatien",
+  "traits": [
+    [
+      "Patient",
+      "Il sait que les belles choses prennent du **temps**."
+    ],
+    [
+      "Persévérant",
+      "Quand il commence, il va jusqu'au bout."
+    ],
+    [
+      "Discret",
+      "Il agit sans bruit, mais avec cœur."
+    ]
+  ]
+}
