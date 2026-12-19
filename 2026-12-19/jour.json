@@ -1,0 +1,33 @@
+{
+  "date_texte": "Samedi 19 décembre",
+  "nom_saint": "Saint Urbain",
+  "prenom_principal": "Urbain",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Urbain(e)s",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Urbain", "Urbaine", "Urban", "Urbano", "Urbana"],
+  "titre_histoire": "Le pape des écoles",
+  "histoire": "Moine né en Lozère, **Guillaume Grimoard** devient pape à Avignon en 1362 sous le nom d'**Urbain V** et fonde de nombreux collèges.",
+  "pensee": "Et si apprendre restait la plus belle des aventures ?",
+  "anecdote_titre": "Un pape qui n'était pas cardinal !",
+  "anecdote": "Simple abbé de **Saint-Victor de Marseille**, il n'était ni évêque ni cardinal le jour de son élection.",
+  "picto": "🏛️",
+  "signification": "Du latin __urbanus__, « de la ville », mais aussi « poli, raffiné ». D'où notre mot urbanité !",
+  "aussi_fetes": [
+    "saint Grégoire (évêque d'Auxerre)",
+    "sainte Fauste (mère de sainte Anastasie)",
+    "saint Timothée (diacre en Maurétanie)"
+  ],
+  "carte": {
+    "origine": "Du latin __urbanus__, « de la ville », tiré de __urbs__, « la ville ».",
+    "voyage": "Latin **Urbanus** → prénom de huit papes → français **Urbain**.",
+    "monde": "Urban (anglais, allemand, polonais), Urbano (italien, espagnol), Urbanus (latin).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Urbain",
+  "traits": [
+    ["Courtois", "Fidèle à son prénom latin : poli et raffiné."],
+    ["Sociable", "Un vrai citadin qui aime les **rencontres**."],
+    ["Spirituel", "Toujours le mot juste pour faire sourire."]
+  ]
+}
