@@ -1,0 +1,28 @@
+{
+ "prenom": "Inès",
+ "accroche": "La petite sœur **ibérique** d'Agnès !",
+ "etapes": [
+  {
+   "etiquette": "Étape 1 · D'où vient-il ?",
+   "titre": "Une racine grecque",
+   "texte": "Du grec __hagnos__, « **pur**, chaste ». Il donne le prénom **Hagnè**, latinisé en **Agnes**."
+  },
+  {
+   "etiquette": "Étape 2 · Une sainte romaine",
+   "titre": "L'agneau d'Agnès",
+   "texte": "Sainte **Agnès**, martyre à Rome, rend le prénom célèbre. Rapproché du latin __agnus__, « **agneau** », il lui vaut son emblème."
+  },
+  {
+   "etiquette": "Étape 3 · Escale au Portugal",
+   "titre": "Inês, la reine morte",
+   "texte": "Agnès devient **Inés** en Espagne et **Inês** au Portugal. Au XIVᵉ siècle, **Inês de Castro** inspire la légende de la « **Reine morte** »."
+  },
+  {
+   "etiquette": "Étape 4 · Arrivée en France",
+   "titre": "Le grand succès",
+   "texte": "Longtemps rare chez nous, **Inès** s'envole : **7ᵉ prénom** féminin en 2005 avec **4 670 naissances** (Insee)."
+  }
+ ],
+ "monde": "**Inés** (espagnol), **Inês** (portugais), **Agnese** (italien), **Agnieszka** (polonais), **Inessa** (russe).",
+ "question": "Et vous, team Agnès ou team Inès ?"
+}
