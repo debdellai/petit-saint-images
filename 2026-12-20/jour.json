@@ -1,0 +1,33 @@
+{
+  "date_texte": "Dimanche 20 décembre",
+  "nom_saint": "Saint Théophile",
+  "prenom_principal": "Théophile",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Théophile",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Théophile", "Théophila", "Theophilus", "Teófilo", "Teofil"],
+  "titre_histoire": "Le courage au tribunal",
+  "histoire": "À Alexandrie vers 250, **Théophile** et des soldats voient un chrétien torturé faiblir. Ils l'encouragent et se disent **chrétiens** à leur tour.",
+  "pensee": "Et si un simple encouragement pouvait tout changer ?",
+  "anecdote_titre": "Mozart s'appelait Théophile !",
+  "anecdote": "Baptisé **Theophilus**, il préférait ses équivalents latin et italien : **Amadeus**, Amadeo, Amadè.",
+  "picto": "🎼",
+  "signification": "Du grec __theos__, « dieu », et __philos__, « ami » : « ami de Dieu ».",
+  "aussi_fetes": [
+    "saint Dominique de Silos (abbé en Castille)",
+    "saint Philogone (évêque d'Antioche)",
+    "saint Ursanne (moine du Jura)"
+  ],
+  "carte": {
+    "origine": "Du grec __theos__ (dieu) et __philos__ (ami) : « ami de Dieu ».",
+    "voyage": "Grec **Theophilos** → latin **Theophilus** → français **Théophile**.",
+    "monde": "Theophil (allemand), Teofilo (italien), Teófilo (espagnol), Teofil (polonais), Feofil (russe).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Théophile",
+  "traits": [
+    ["Bienveillant", "Fidèle à son prénom : un **ami** sur qui compter."],
+    ["Curieux", "Il aime comprendre le pourquoi des choses."],
+    ["Généreux", "Toujours prêt à encourager les autres."]
+  ]
+}
