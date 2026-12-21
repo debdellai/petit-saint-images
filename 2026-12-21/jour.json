@@ -1,0 +1,33 @@
+{
+  "date_texte": "Lundi 21 décembre",
+  "nom_saint": "Saint Pierre Canisius",
+  "prenom_principal": "Pierre",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Pierre",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Pierre", "Pierrette", "Peter", "Pedro", "Pietro", "Pieter"],
+  "titre_histoire": "Le jésuite au catéchisme",
+  "histoire": "Né à **Nimègue** en 1521, ce jésuite parcourt l'Allemagne, l'Autriche et la Suisse pour prêcher, enseigner et fonder des **collèges**.",
+  "pensee": "Et si on prenait le temps d'expliquer simplement ce qui nous tient à cœur ?",
+  "anecdote_titre": "Un best-seller du XVIᵉ siècle !",
+  "anecdote": "Son **catéchisme**, écrit dès 1555, connaît environ **200 éditions** de son vivant.",
+  "picto": "📖",
+  "signification": "Du grec __petros__, « pierre, rocher ». Un prénom solide comme le roc !",
+  "aussi_fetes": [
+    "saint Michée (prophète)",
+    "saint Thémistocle (martyr en Lycie)",
+    "bienheureux Pierre Friedhofen (ramoneur à Coblence)"
+  ],
+  "carte": {
+    "origine": "Du grec __petros__, « pierre, rocher », surnom donné par Jésus à l'apôtre Simon.",
+    "voyage": "Grec **Petros** → latin **Petrus** → français **Pierre**.",
+    "monde": "Peter (anglais, allemand), Pedro (espagnol), Pietro (italien), Pieter (néerlandais), Piotr (polonais).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Pierre",
+  "traits": [
+    ["Solide", "Fidèle à son prénom : on peut **compter** sur lui."],
+    ["Volontaire", "Quand il a un projet, il va jusqu'au bout."],
+    ["Chaleureux", "Sous ses airs de roc, un cœur tendre."]
+  ]
+}
