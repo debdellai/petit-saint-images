@@ -1,0 +1,29 @@
+{
+  "date_texte": "Mardi 22 décembre",
+  "nom_saint": "Sainte Françoise-Xavière",
+  "prenom_principal": "Françoise",
+  "accord": "préférée",
+  "bonne_fete_a": "toutes les Françoise",
+  "qui": "Qui était-elle ?",
+  "prenoms": ["Françoise-Xavière", "Françoise", "Xavière", "Francesca", "Saveria"],
+  "titre_histoire": "La mère des émigrants",
+  "histoire": "Née en **Lombardie** en 1850, Francesca Cabrini rêvait de la Chine. Le pape l'envoie à **New York**, auprès des émigrés italiens.",
+  "pensee": "Et si un changement de cap nous menait exactement là où l'on a besoin de nous ?",
+  "anecdote_titre": "Des violettes dans des bateaux en papier !",
+  "anecdote": "Petite, elle les appelait ses « **missionnaires** ». Adulte, elle traversera l'Atlantique **24 fois**.",
+  "picto": "⛵",
+  "signification": "Du latin __Franciscus__, lié au peuple des Francs, « libre ».",
+  "aussi_fetes": ["saint Ischyrion (martyr en Égypte)", "saint Hunger (évêque d'Utrecht)", "bienheureux Thomas Holland (jésuite anglais)"],
+  "carte": {
+    "origine": "Féminin de François, du nom du peuple **franc**, dont le sens est aussi « libre ».",
+    "voyage": "Latin **Franciscus** → latin **Francisca** → français **Françoise**.",
+    "monde": "Frances (anglais), Francesca (italien), Francisca (espagnol), Franziska (allemand).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Françoise",
+  "traits": [
+    ["Déterminée", "Quand elle a une idée, elle **traverse** les océans."],
+    ["Généreuse", "Sa porte et son cœur sont **grands ouverts**."],
+    ["Élégante", "Une classe naturelle, sans en faire trop."]
+  ]
+}
