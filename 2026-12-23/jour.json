@@ -1,0 +1,48 @@
+{
+  "date_texte": "Mercredi 23 décembre",
+  "nom_saint": "Saint Armand",
+  "prenom_principal": "Armand",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Armand",
+  "qui": "Qui était-il ?",
+  "prenoms": [
+    "Armand",
+    "Armande",
+    "Armando",
+    "Armandine",
+    "Hermann"
+  ],
+  "titre_histoire": "L'évêque des montagnes",
+  "histoire": "Né en Bavière, Armand, ou **Hartmann**, devient évêque de **Brixen**, dans les Alpes, en 1140. Il y vit très simplement.",
+  "pensee": "Et si la vraie force, c'était de rester simple ?",
+  "anecdote_titre": "Son abbaye fait toujours du vin !",
+  "anecdote": "Fondée par lui en **1142**, l'abbaye de **Neustift** abrite l'une des plus anciennes caves en activité au monde.",
+  "picto": "🍇",
+  "signification": "Du germanique __hard__, « fort », et __man__, « homme ».",
+  "aussi_fetes": [
+    "saint Jean de Kenty (prêtre polonais)",
+    "saint Yves de Chartres",
+    "sainte Marguerite d'Youville"
+  ],
+  "carte": {
+    "origine": "Germanique __hard__, « fort », ou __hari__, « armée », et __man__, « homme ».",
+    "voyage": "Germanique **Hardman** ou **Hariman** → français **Armand**.",
+    "monde": "Armando (espagnol), Hermann (allemand), Ermanno (italien).",
+    "france": "Son grand succès : **1910**, avec environ 1 400 naissances."
+  },
+  "caractere_titre": "Le caractère des Armand",
+  "traits": [
+    [
+      "Fort",
+      "C'est écrit dans son prénom, tout **simplement**."
+    ],
+    [
+      "Courageux",
+      "Il avance, même quand la pente est **raide**."
+    ],
+    [
+      "Loyal",
+      "Un allié **fidèle**, par tous les temps."
+    ]
+  ]
+}
