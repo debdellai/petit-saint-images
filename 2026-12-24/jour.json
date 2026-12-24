@@ -1,0 +1,29 @@
+{
+  "date_texte": "Jeudi 24 décembre",
+  "nom_saint": "Sainte Adèle",
+  "prenom_principal": "Adèle",
+  "accord": "préférée",
+  "bonne_fete_a": "toutes les Adèle",
+  "qui": "Qui était-elle ?",
+  "prenoms": ["Adèle", "Adela", "Adélie", "Adelia", "Irmine", "Delphin"],
+  "titre_histoire": "L'abbesse à la porte ouverte",
+  "histoire": "Noble dame franque devenue veuve, Adèle dirige au VIIIe siècle l'abbaye de **Pfalzel**, près de Trèves. Les voyageurs y trouvent bon accueil.",
+  "pensee": "Et si, ce soir, on gardait une petite place pour l'invité surprise ?",
+  "anecdote_titre": "Un cheval, sinon il part à pied !",
+  "anecdote": "Conquis par **saint Boniface**, de passage à table, son petit-fils **Grégoire** veut le suivre. Elle finit par lui donner un cheval.",
+  "picto": "🐎",
+  "signification": "Du germanique __adal__, « noble ».",
+  "aussi_fetes": ["saint Delphin (évêque de Bordeaux)", "sainte Irmine (abbesse à Trèves)", "saint Charbel (moine libanais)"],
+  "carte": {
+    "origine": "Du germanique __adal__, « noble », que l'on retrouve aussi dans Adélaïde et Adeline.",
+    "voyage": "Germanique **adal** → **Adela** → français **Adèle**.",
+    "monde": "Adele (anglais, allemand, italien), Adela et Adelia (espagnol).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Adèle",
+  "traits": [
+    ["Sensible", "Elle devine ce que vous n'avez **pas encore dit**."],
+    ["Loyale", "Discrète, mais **toujours là** quand il le faut."],
+    ["Chaleureuse", "Avec elle, il y a toujours une place à table."]
+  ]
+}
