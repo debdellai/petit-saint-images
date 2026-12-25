@@ -1,0 +1,29 @@
+{
+  "date_texte": "Vendredi 25 décembre",
+  "nom_saint": "Noël",
+  "prenom_principal": "Noël",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Noël et Noëlle",
+  "qui": "Que fête-t-on ?",
+  "prenoms": ["Noël", "Noëlle", "Noélie", "Noëlla", "Noelia", "Natale"],
+  "titre_histoire": "La nuit de Bethléem",
+  "histoire": "On fête la naissance de **Jésus** : un nouveau-né couché dans une **mangeoire**, faute de place dans la salle commune.",
+  "pensee": "Et si les plus belles lumières commençaient toutes petites ?",
+  "anecdote_titre": "En 1521, les sapins avaient leurs gardes !",
+  "anecdote": "À **Sélestat**, en Alsace, la ville paie **4 schillings** aux gardes forestiers pour surveiller les arbres avant Noël.",
+  "picto": "🎄",
+  "signification": "Du latin __natalis__, « de la naissance ».",
+  "aussi_fetes": ["sainte Anastasie (martyre à Sirmium)", "saint Albert Chmielowski (frère des pauvres à Cracovie)"],
+  "carte": {
+    "origine": "Du latin __natalis__, « de la naissance », dans __dies natalis__, « jour de naissance ».",
+    "voyage": "Latin **natalis** → ancien français **nael**, puis **noel** → français **Noël**.",
+    "monde": "Noel (anglais), Natale (italien), Noelia (espagnol, au féminin).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Noël",
+  "traits": [
+    ["Rayonnant", "Il allume les sourires comme une **guirlande**."],
+    ["Généreux", "Avec lui, c'est un peu cadeau **toute l'année**."],
+    ["Optimiste", "Même en plein hiver, il voit la lumière."]
+  ]
+}
