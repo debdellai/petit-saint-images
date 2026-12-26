@@ -1,0 +1,29 @@
+{
+  "date_texte": "Samedi 26 décembre",
+  "nom_saint": "Saint Étienne",
+  "prenom_principal": "Étienne",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Étienne",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Étienne", "Stéphane", "Esteban", "Steven", "Stephen", "Stefan", "Steve"],
+  "titre_histoire": "Le premier des diacres",
+  "histoire": "À Jérusalem, les apôtres le choisissent pour **aider les plus pauvres**. Premier martyr chrétien, il prie jusqu'au bout pour ses **ennemis**.",
+  "pensee": "Et si pardonner, c'était déjà se sentir plus léger ?",
+  "anecdote_titre": "Les Stéphanois lui doivent leur nom !",
+  "anecdote": "Étienne vient du grec **Stephanos**. Voilà pourquoi, à **Saint-Étienne**, on n'est pas Étiennois… mais **Stéphanois** !",
+  "picto": "👑",
+  "signification": "Du grec __stephanos__, « couronne ».",
+  "aussi_fetes": ["saint Denys (pape)", "saint Zosime (pape)", "sainte Vicenta María López y Vicuña"],
+  "carte": {
+    "origine": "Du grec __stephanos__, « couronne », celle que l'on offrait aux vainqueurs.",
+    "voyage": "Grec **Stephanos** → latin **Stephanus** → ancien français **Estienne** → **Étienne**.",
+    "monde": "Stephen (anglais), Stefano (italien), Esteban (espagnol), Stefan (allemand).",
+    "france": "Son année record : **1996**, avec près de 1 200 naissances."
+  },
+  "caractere_titre": "Le caractère des Étienne",
+  "traits": [
+    ["Curieux", "Il a toujours une question **d'avance**."],
+    ["Loyal", "Un ami **fidèle**, même les lendemains de fête."],
+    ["Sociable", "Avec lui, la table n'est **jamais** trop grande."]
+  ]
+}
