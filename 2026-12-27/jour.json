@@ -1,0 +1,29 @@
+{
+  "date_texte": "Dimanche 27 décembre",
+  "nom_saint": "Saint Jean",
+  "prenom_principal": "Jean",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Jean",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Jean", "Johan", "Evan", "Ivan", "Gianni", "Juan", "Johnny"],
+  "titre_histoire": "Le disciple bien-aimé",
+  "histoire": "Pêcheur sur le lac de Tibériade, il suit Jésus avec son frère **Jacques**. La tradition lui attribue le **quatrième Évangile**.",
+  "pensee": "Et si aimer, tout simplement, c'était l'essentiel ?",
+  "anecdote_titre": "Le 27 décembre, on bénit le vin pour lui !",
+  "anecdote": "Selon la légende, Jean but une **coupe empoisonnée** sans aucun mal. D'où le « **vin de la Saint-Jean** », béni ce jour-là.",
+  "picto": "🍷",
+  "signification": "De l'hébreu __Yohanan__, « Dieu fait grâce ».",
+  "aussi_fetes": ["sainte Fabiola", "saint Théodore"],
+  "carte": {
+    "origine": "De l'hébreu __Yohanan__, « Dieu fait grâce ».",
+    "voyage": "Hébreu **Yohanan** → grec **Iôannès** → latin **Johannes** → ancien français **Jehan** → **Jean**.",
+    "monde": "John (anglais), Juan (espagnol), Giovanni (italien), Ivan (russe), Seán (irlandais).",
+    "france": "N° 1 des garçons en **1946**, avec 53 380 naissances (INSEE)."
+  },
+  "caractere_titre": "Le caractère des Jean",
+  "traits": [
+    ["Tendre", "Un grand cœur, parfois **bien caché**."],
+    ["Charismatique", "Quand il raconte, tout le monde **écoute**."],
+    ["Droit", "Avec lui, une parole est une **parole**."]
+  ]
+}
