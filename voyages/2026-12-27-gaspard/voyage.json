@@ -1,0 +1,28 @@
+{
+ "prenom": "Gaspard",
+ "accroche": "Un roi mage venu d'**Orient**, avec un trésor dans son nom !",
+ "etapes": [
+  {
+   "etiquette": "Étape 1 · D'où vient-il ?",
+   "titre": "Le gardien du trésor",
+   "texte": "Sans doute de l'hébreu biblique __gizbar__, « **trésorier** », un mot lui-même venu du **vieux perse**."
+  },
+  {
+   "etiquette": "Étape 2 · Sur la route de l'étoile",
+   "titre": "Un roi mage",
+   "texte": "La Bible ne nomme pas les mages. C'est la **tradition** qui les appelle **Gaspard**, Melchior et Balthazar."
+  },
+  {
+   "etiquette": "Étape 3 · Escale en musique",
+   "titre": "Gaspard de la nuit",
+   "texte": "Le prénom entre dans le titre des poèmes d'**Aloysius Bertrand** (1842), puis d'une œuvre pour piano de **Ravel** (1908)."
+  },
+  {
+   "etiquette": "Étape 4 · En France",
+   "titre": "Le grand retour",
+   "texte": "Très rare dans les années 1950, il revient en force : record en **2022**, avec environ **1 600 naissances** (Insee)."
+  }
+ ],
+ "monde": "**Jasper** (anglais), **Kaspar** (allemand), **Gaspare** (italien), **Gaspar** (espagnol), **Kacper** (polonais).",
+ "question": "Gaspard, Melchior ou Balthazar ?"
+}
