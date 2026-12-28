@@ -1,0 +1,29 @@
+{
+  "date_texte": "Lundi 28 décembre",
+  "nom_saint": "Saints Innocents",
+  "prenom_principal": "Innocent",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Innocent",
+  "qui": "Qui étaient-ils ?",
+  "prenoms": ["Innocent", "Innocente", "Innocenzo", "Inocencio", "Innokenti"],
+  "titre_histoire": "Les petits de Bethléem",
+  "histoire": "L'Évangile raconte qu'**Hérode**, jaloux d'un roi nouveau-né, s'en prit aux tout-petits de **Bethléem**. On honore leur mémoire.",
+  "pensee": "Et si on veillait, aujourd'hui, sur plus petit que soi ?",
+  "anecdote_titre": "En Espagne, le poisson d'avril, c'est aujourd'hui !",
+  "anecdote": "Le 28 décembre, on s'y fait des **farces** et on accroche des **bonshommes en papier** dans le dos des copains.",
+  "picto": "🎭",
+  "signification": "Du latin __innocens__, « qui ne nuit pas ».",
+  "aussi_fetes": ["saint Gaspard del Bufalo", "sainte Catherine Volpicelli", "saint Antoine de Lérins"],
+  "carte": {
+    "origine": "Du latin __innocens__, « qui ne nuit pas », de __in-__ (négation) et __nocens__ (« nuisible »).",
+    "voyage": "Latin **innocens** → nom latin **Innocentius** → français **Innocent**.",
+    "monde": "Innocenzo (italien), Inocencio (espagnol), Innokenti (russe).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Innocent",
+  "traits": [
+    ["Chaleureux", "Avec lui, on se sent **tout de suite** à l'aise."],
+    ["Patient", "Il laisse à chacun le temps d'**éclore**."],
+    ["Pacifique", "Une dispute ? Il trouve les mots qui **apaisent**."]
+  ]
+}
