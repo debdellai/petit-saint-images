@@ -1,0 +1,29 @@
+{
+  "date_texte": "Mardi 29 décembre",
+  "nom_saint": "Saint David",
+  "prenom_principal": "David",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les David",
+  "qui": "Qui était-il ?",
+  "prenoms": ["David", "Davina", "Dave", "Davide", "Davia", "Dewi"],
+  "titre_histoire": "Le berger devenu roi",
+  "histoire": "Jeune berger et musicien, il affronte le géant **Goliath** avec une simple **fronde**. Il deviendra roi d'Israël.",
+  "pensee": "Et si nos petits cailloux suffisaient à faire tomber nos géants ?",
+  "anecdote_titre": "Le roi de pique, c'est lui !",
+  "anecdote": "Dans le jeu de cartes français, chaque roi a un nom. Celui de **pique** s'appelle **David**, comme le roi de la Bible.",
+  "picto": "👑",
+  "signification": "De l'hébreu __Dawid__, « bien-aimé ».",
+  "aussi_fetes": ["saint Thomas Becket", "saint Trophime d'Arles", "saint Marcel (abbé)"],
+  "carte": {
+    "origine": "De l'hébreu __Dawid__, « bien-aimé ».",
+    "voyage": "Hébreu **Dawid** → grec **Dauid** → latin **David** → français **David**.",
+    "monde": "Davide (italien), Dawid (polonais), Dewi (gallois), Daoud (arabe).",
+    "france": "Une star des années 70 : plus de **19 000** petits David rien qu'en **1972**."
+  },
+  "caractere_titre": "Le caractère des David",
+  "traits": [
+    ["Loyal", "Un ami sur qui l'on peut **vraiment** compter."],
+    ["Persévérant", "Même face à un géant, il **ne recule pas**."],
+    ["Sage", "Il réfléchit d'abord, il **vise juste** ensuite."]
+  ]
+}
