@@ -1,0 +1,29 @@
+{
+  "date_texte": "Mercredi 30 décembre",
+  "nom_saint": "Saint Roger",
+  "prenom_principal": "Roger",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Roger",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Roger", "Rodger", "Rogier", "Rogelio", "Ruggero", "Rutger"],
+  "titre_histoire": "L'évêque à la porte ouverte",
+  "histoire": "Évêque de **Cannes**, dans les Pouilles, en Italie, il aide sa ville détruite à se relever. Sa maison reste ouverte aux **pauvres** et aux **pèlerins**.",
+  "pensee": "Et si on laissait, nous aussi, notre porte un peu entrouverte ?",
+  "anecdote_titre": "« Roger ! » à la radio, ça veut dire « bien reçu » !",
+  "anecdote": "Dans l'ancien alphabet radio des militaires américains, **Roger** désignait la lettre **R**, comme **« received »** (reçu).",
+  "picto": "📻",
+  "signification": "Du germanique __hrod__, « gloire », et __gar__, « lance ».",
+  "aussi_fetes": ["saint Perpet de Tours", "saint Germer de Fly", "bienheureuse Marguerite Colonna"],
+  "carte": {
+    "origine": "Du germanique __hrod__, « gloire », et __gar__, « lance ».",
+    "voyage": "Germanique **Hrodgar** → ancien français **Rogier** → français **Roger**.",
+    "monde": "Ruggero (italien), Rogelio (espagnol), Rogério (portugais), Rutger (néerlandais).",
+    "france": "Une star des années 20 : plus de **13 500** petits Roger rien qu'en **1925**."
+  },
+  "caractere_titre": "Le caractère des Roger",
+  "traits": [
+    ["Déterminé", "Quand il a une idée, il va **jusqu'au bout**."],
+    ["Loyal", "Une promesse de Roger ? **Bien reçue**, et tenue."],
+    ["Généreux", "Chez lui, il y a **toujours** une place à table."]
+  ]
+}
