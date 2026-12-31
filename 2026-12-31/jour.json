@@ -1,0 +1,28 @@
+{
+  "date_texte": "Jeudi 31 décembre",
+  "nom_saint": "Saint Sylvestre",
+  "prenom_principal": "Sylvestre",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Sylvestre",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Sylvestre", "Silvestre", "Sylvester", "Silvestro", "Silvestra"],
+  "titre_histoire": "Le pape des grands débuts",
+  "histoire": "Pape de **314** à **335**, au temps de l'empereur Constantin, il voit s'élever les premières grandes **basiliques** de Rome.",
+  "pensee": "Et nous, que voudrions-nous bâtir de beau l'an prochain ?",
+  "anecdote_titre": "En Allemagne, le réveillon porte son nom !",
+  "anecdote": "Ce soir, les Allemands fêtent **« Silvester »** et les Polonais **« Sylwester »** : sa fête tombe le dernier jour de l'année.",
+  "picto": "🎆",
+  "signification": "Du latin __silvestris__, « de la forêt », tiré de __silva__, « forêt ».",
+  "aussi_fetes": ["sainte Colombe de Sens", "sainte Mélanie la Jeune", "saint Jean-François Régis"],
+  "carte": {
+    "origine": "Du latin __silvestris__, « de la forêt », tiré de __silva__, « forêt ».",
+    "voyage": "Latin **silvestris** → latin **Silvester** → français **Sylvestre**.",
+    "monde": "Silvestro (italien), Silvestre (espagnol), Sylwester (polonais), Szilveszter (hongrois)."
+  },
+  "caractere_titre": "Le caractère des Sylvestre",
+  "traits": [
+    ["Réfléchi", "Il prend le temps **avant** de se lancer."],
+    ["Sensible", "Il devine vos soucis **sans un mot**."],
+    ["Fidèle", "Un ami présent **jusqu'au dernier jour** de l'année."]
+  ]
+}
