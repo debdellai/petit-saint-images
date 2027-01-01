@@ -1,0 +1,29 @@
+{
+  "date_texte": "Vendredi 1er janvier",
+  "nom_saint": "Sainte Marie",
+  "prenom_principal": "Marie",
+  "accord": "préférée",
+  "bonne_fete_a": "toutes les Marie… et bonne année !",
+  "qui": "Que fête-t-on ?",
+  "prenoms": ["Marie", "Maria", "Mary", "Maryse", "Myriam", "Mariam"],
+  "titre_histoire": "Une maman pour ouvrir l'année",
+  "histoire": "Huit jours après Noël, on fête Marie, **mère de Jésus**. C'est la première fête mariale de **Rome**, dès le VIIe siècle.",
+  "pensee": "Et si on commençait l'année en prenant soin de ceux qu'on aime ?",
+  "anecdote_titre": "L'année n'a pas toujours commencé le 1er janvier !",
+  "anecdote": "En France, elle débutait parfois à **Noël** ou à **Pâques**, selon les régions. Le roi **Charles IX** a mis tout le monde d'accord en **1564**.",
+  "picto": "🎊",
+  "signification": "De l'hébreu __Miryam__, au sens discuté : peut-être « aimée ».",
+  "aussi_fetes": ["saint Odilon de Cluny", "saint Fulgence de Ruspe", "saint Guillaume de Dijon"],
+  "carte": {
+    "origine": "De l'hébreu __Miryam__. Son sens reste un mystère : peut-être « aimée ».",
+    "voyage": "Hébreu **Miryam** → grec **Mariam** → latin **Maria** → français **Marie**.",
+    "monde": "Mary (anglais), Maria (italien), Máire (irlandais), Maryam (arabe).",
+    "france": "Année record depuis 1946 : **1947**, avec 32 780 petites Marie (INSEE)."
+  },
+  "caractere_titre": "Le caractère des Marie",
+  "traits": [
+    ["Douce", "Sa présence **apaise** toute la maisonnée."],
+    ["Patiente", "Avec elle, chacun avance **à son rythme**."],
+    ["Sereine", "Même un 1er janvier, elle garde la tête **claire** !"]
+  ]
+}
