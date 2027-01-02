@@ -1,0 +1,29 @@
+{
+  "date_texte": "Samedi 2 janvier",
+  "nom_saint": "Saint Basile",
+  "prenom_principal": "Basile",
+  "accord": "préféré",
+  "bonne_fete_a": "tous les Basile",
+  "qui": "Qui était-il ?",
+  "prenoms": ["Basile", "Basil", "Vassili", "Vassilis", "Basilio", "Basilina"],
+  "titre_histoire": "Le grand cœur de Césarée",
+  "histoire": "Évêque en Cappadoce, dans l'actuelle **Turquie**, il fonde aux portes de sa ville un lieu où l'on accueille les voyageurs et soigne les **pauvres**.",
+  "pensee": "Et si notre plus belle résolution était de faire une place à quelqu'un ?",
+  "anecdote_titre": "En Grèce, le Père Noël s'appelle Basile !",
+  "anecdote": "**Agios Vassilis** passe au Nouvel An. On partage alors la **vassilopita**, un gâteau où se cache une pièce porte-bonheur.",
+  "picto": "🎅",
+  "signification": "Du grec __basileus__, « roi ».",
+  "aussi_fetes": ["saint Grégoire de Nazianze", "saint Adalard de Corbie", "bienheureuse Marie-Anne Blondin"],
+  "carte": {
+    "origine": "Du grec __basileus__, « roi ». Le mot « basilic » a la même racine !",
+    "voyage": "Grec **Basileios** → latin **Basilius** → français **Basile**.",
+    "monde": "Basil (anglais), Basilio (italien), Vassili (russe), Vasile (roumain), Bazyli (polonais).",
+    "france": ""
+  },
+  "caractere_titre": "Le caractère des Basile",
+  "traits": [
+    ["Réfléchi", "Il pèse ses mots avant de **trancher**."],
+    ["Déterminé", "Quand il a une idée, il va **jusqu'au bout**."],
+    ["Bienveillant", "Un roi, oui, mais au **grand cœur** !"]
+  ]
+}
